@@ -1,18 +1,27 @@
 const noticias = [
   {
+    id: 286,
+    titulo: "Crónica: Argentina 2-1 Alemania, con los titulares, los goles y las claves del partido histórico",
+    resumen: "Nüsken puso en ventaja a Alemania, Holzheier empató antes del descanso y Maricel Pereyra selló el 2-1. Los equipos, las jugadas y las voces de las alemanas.",
+    imagen: "https://img.lagaceta.com.ar/fotos/notas/2026/11/30/las-elegidas-11-titulares-dispuso-portanova-posan-estadio-nico-diego-armando-maradona-antes-pitazo-inicial-1164943-094131.jpg",
+    categoria: "seleccion",
+    fecha: "30 nov 2026",
+    pagina: "cronica-argentina-2-1-alemania-titulares-goles-estadio-unico.html"
+  },
+  {
     id: 285,
     titulo: "La Selección femenina hizo historia: venció 2-1 a Alemania en la reinauguración del Estadio Único",
     resumen: "Argentina dio vuelta el partido con goles de Agostina Holzheier y Maricel Pereyra y le ganó por primera vez a Alemania, bicampeona mundial.",
-    imagen: "https://www.infobae.com/resizer/v2/O243AUVSMRBEXD5UUBKGJWPE6Q.jpg?auth=0cf2e61d636513c9b29d1ea6db7b68cdd3cbcbcc0fe76ca7cb8e6c2f19a500ed&smart=true&width=1200&height=630&quality=85",
+    imagen: "https://statics.bigbangnews.com/2026/11/6b0d689524ece.jpg",
     categoria: "seleccion",
     fecha: "30 nov 2026",
     pagina: "seleccion-femenina-hizo-historia-vencio-2-1-alemania-estadio-unico.html"
   },
   {
     id: 284,
-    titulo: "Unas 20.000 personas llenaron el Estadio Único en su reinauguración con la Selección femenina",
+    titulo: "Más de 21.000 personas en la reinauguración del Estadio Único con la Selección femenina",
     resumen: "El fútbol volvió a La Plata con una multitud que acompañó al equipo de Portanova en la victoria 2-1 ante Alemania.",
-    imagen: "https://www.afa.com.ar/es/media/manager/1000/750/c/aHR0cHM6Ly93d3cuYWZhLmNvbS5hci91cGxvYWQvMjAyNi9MYXUvSU1HXzM2NzMuSlBH",
+    imagen: "https://statics.bigbangnews.com/2026/11/6b0d68965f700.jpg",
     categoria: "seleccion",
     fecha: "30 nov 2026",
     pagina: "mas-de-20-mil-personas-reinauguracion-estadio-unico-seleccion-femenina.html"
@@ -21,7 +30,7 @@ const noticias = [
     id: 283,
     titulo: "Portanova, tras vencer a Alemania: “Vamos por buen camino”",
     resumen: "El entrenador se mostró orgulloso de sus jugadoras, destacó la alegría que le dieron a la gente y pidió que no los subestimen.",
-    imagen: "https://www.infobae.com/resizer/v2/OKHTF7GWWRAXHPO5XH2UFPYQDE.jpg?auth=ea091bb18b2d4dad061f3f1c437085f55bdcc4e23442accc32975ab5b64deec8&smart=true&width=800&height=533&quality=85",
+    imagen: "https://img.lagaceta.com.ar/fotos/notas/2026/11/30/abrazo-grupal-jugadoras-portanova-celebran-uno-tantos-estadio-nico-diego-armando-maradona-1164943-093838.jpg",
     categoria: "seleccion",
     fecha: "30 nov 2026",
     pagina: "portanova-vamos-por-buen-camino-tras-victoria-alemania.html"
@@ -30,7 +39,7 @@ const noticias = [
     id: 282,
     titulo: "Después de ganarle a Alemania, la Selección está obligada a ganarle a Uruguay",
     resumen: "El equipo de Portanova cierra el año el viernes 4 de diciembre en Barracas Central. Tras el 2-1, el clásico rioplatense ya no admite un tropiezo.",
-    imagen: "https://www.afa.com.ar/es/media/manager/1000/750/c/aHR0cHM6Ly93d3cuYWZhLmNvbS5hci91cGxvYWQvMjAyNi9MYXUvSU1HXzM2NzIuSlBH",
+    imagen: "https://statics.bigbangnews.com/2026/11/6b0d6896088db.jpg",
     categoria: "seleccion",
     fecha: "30 nov 2026",
     pagina: "seleccion-obligada-ganarle-uruguay-cierre-2026.html"
