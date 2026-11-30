@@ -12,16 +12,16 @@ const noticias = [
     id: 285,
     titulo: "La Selección femenina hizo historia: venció 2-1 a Alemania en la reinauguración del Estadio Único",
     resumen: "Argentina dio vuelta el partido con goles de Agostina Holzheier y Maricel Pereyra y le ganó por primera vez a Alemania, bicampeona mundial.",
-    imagen: "https://statics.bigbangnews.com/2026/11/6b0d689524ece.jpg",
+    imagen: "seleccion-gano-2-1-alemania-remate.jpg",
     categoria: "seleccion",
     fecha: "30 nov 2026",
     pagina: "seleccion-femenina-hizo-historia-vencio-2-1-alemania-estadio-unico.html"
   },
   {
     id: 284,
-    titulo: "Más de 21.000 personas en la reinauguración del Estadio Único con la Selección femenina",
+    titulo: "20.150 hinchas en la reinauguración del Estadio Único con la Selección femenina",
     resumen: "El fútbol volvió a La Plata con una multitud que acompañó al equipo de Portanova en la victoria 2-1 ante Alemania.",
-    imagen: "https://statics.bigbangnews.com/2026/11/6b0d68965f700.jpg",
+    imagen: "estadio-unico-publico-seleccion-alemania.jpg",
     categoria: "seleccion",
     fecha: "30 nov 2026",
     pagina: "mas-de-20-mil-personas-reinauguracion-estadio-unico-seleccion-femenina.html"
@@ -30,7 +30,7 @@ const noticias = [
     id: 283,
     titulo: "Portanova, tras vencer a Alemania: “Vamos por buen camino”",
     resumen: "El entrenador se mostró orgulloso de sus jugadoras, destacó la alegría que le dieron a la gente y pidió que no los subestimen.",
-    imagen: "https://img.lagaceta.com.ar/fotos/notas/2026/11/30/abrazo-grupal-jugadoras-portanova-celebran-uno-tantos-estadio-nico-diego-armando-maradona-1164943-093838.jpg",
+    imagen: "portanova-conferencia-tras-alemania.jpg",
     categoria: "seleccion",
     fecha: "30 nov 2026",
     pagina: "portanova-vamos-por-buen-camino-tras-victoria-alemania.html"
