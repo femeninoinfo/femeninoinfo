@@ -12,7 +12,7 @@ const noticias = [
     id: 284,
     titulo: "Unas 20.000 personas llenaron el Estadio Único en su reinauguración con la Selección femenina",
     resumen: "El fútbol volvió a La Plata con una multitud que acompañó al equipo de Portanova en la victoria 2-1 ante Alemania.",
-    imagen: "https://www.afa.com.ar/upload/2026/Lau/IMG_3673.JPG",
+    imagen: "https://www.afa.com.ar/es/media/manager/1000/750/c/aHR0cHM6Ly93d3cuYWZhLmNvbS5hci91cGxvYWQvMjAyNi9MYXUvSU1HXzM2NzMuSlBH",
     categoria: "seleccion",
     fecha: "30 nov 2026",
     pagina: "mas-de-20-mil-personas-reinauguracion-estadio-unico-seleccion-femenina.html"
@@ -30,7 +30,7 @@ const noticias = [
     id: 282,
     titulo: "Después de ganarle a Alemania, la Selección está obligada a ganarle a Uruguay",
     resumen: "El equipo de Portanova cierra el año el viernes 4 de diciembre en Barracas Central. Tras el 2-1, el clásico rioplatense ya no admite un tropiezo.",
-    imagen: "https://www.afa.com.ar/upload/2026/Lau/IMG_3672.JPG",
+    imagen: "https://www.afa.com.ar/es/media/manager/1000/750/c/aHR0cHM6Ly93d3cuYWZhLmNvbS5hci91cGxvYWQvMjAyNi9MYXUvSU1HXzM2NzIuSlBH",
     categoria: "seleccion",
     fecha: "30 nov 2026",
     pagina: "seleccion-obligada-ganarle-uruguay-cierre-2026.html"
