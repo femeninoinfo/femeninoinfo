@@ -127,6 +127,7 @@ function abrirNoticia(id) {
 var VIDEOS_FI = [
   { id: 'p6ztGksKbqQ', t: 'Mundial Brasil 2027: fecha de sorteo y entradas a la venta', g: 'mundial' },
   { id: 'PFMYRX2F51g', t: 'Argentina vs. Alemania: dónde y a qué hora se juega el amistoso', g: 'seleccion' },
+  { id: 'uXsFiXg02Xc', t: 'Triunfo histórico de Argentina ante Alemania', g: 'vlogs' },
   { id: 'f7Z2M5nrLEA', t: 'All Boys cerró el año en la cancha de Vélez', g: 'vlogs' },
   { id: 'u-5W6k77MiA', t: 'All Boys hace historia y asciende a Primera División', g: 'vlogs' },
   { id: '5tDWkSjMCdA', t: 'La historia de Mercedes Diz', g: 'apertura' },

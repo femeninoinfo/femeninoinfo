@@ -1,5 +1,41 @@
 const noticias = [
   {
+    id: 290,
+    titulo: "Boca y Talleres definen el campeón del Clausura este viernes en La Boutique",
+    resumen: "Boca llega con 32 puntos y Talleres con 30. Si Boca gana o empata, será campeón; Talleres necesita ganar.",
+    imagen: "https://www.clubtalleres.com.ar/wp-content/uploads/2026/11/Talleres-River-Clausura-2026-Resultado-1024x684.jpg",
+    categoria: "apertura",
+    fecha: "9 dic 2026",
+    pagina: "boca-talleres-final-clausura-femenino-viernes-11-diciembre.html"
+  },
+  {
+    id: 289,
+    titulo: "Portanova: “Para el Mundial tenemos que jugar en nuestra mejor versión”",
+    resumen: "Tras el 2-1 a Uruguay, el DT destacó el apoyo del público, la mejora del plantel y habló del camino al Mundial 2027.",
+    imagen: "https://www.analisisdigital.com.ar/sites/default/files/styles/grande_900x507/public/imagenes/noticiasDigitales/german-portanova.jpg.webp?h=75236aa7&itok=iFmaq3Nt",
+    categoria: "seleccion",
+    fecha: "9 dic 2026",
+    pagina: "portanova-para-el-mundial-tenemos-que-jugar-en-nuestra-mejor-version.html"
+  },
+  {
+    id: 288,
+    titulo: "Una Argentina imparable: la Selección sigue haciendo historia rumbo al Mundial 2027",
+    resumen: "Empate en Brasil, primer triunfo ante Alemania y victoria ante Uruguay: la Selección llega al sorteo en su mejor momento.",
+    imagen: "seleccion-gano-2-1-alemania-remate.jpg",
+    categoria: "seleccion",
+    fecha: "9 dic 2026",
+    pagina: "seleccion-argentina-imparable-haciendo-historia-rumbo-mundial-2027.html"
+  },
+  {
+    id: 287,
+    titulo: "Argentina venció 2-1 a Uruguay con doblete de Holzheier y cerró 2026 con triunfo",
+    resumen: "Holzheier marcó dos veces, Uruguay descontó en contra y la Selección ganó el amistoso en Barracas Central.",
+    imagen: "https://www.rosario3.com/__export/1796472330865/sites/rosario3/img/2026/12/05/argentina_femenina.jpg_2106848869.jpg",
+    categoria: "seleccion",
+    fecha: "9 dic 2026",
+    pagina: "argentina-vencio-2-1-uruguay-doblete-holzheier-cierre-2026.html"
+  },
+  {
     id: 286,
     titulo: "Crónica: Argentina 2-1 Alemania, con los titulares, los goles y las claves del partido histórico",
     resumen: "Nüsken puso en ventaja a Alemania, Holzheier empató antes del descanso y Maricel Pereyra selló el 2-1. Los equipos, las jugadas y las voces de las alemanas.",
