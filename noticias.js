@@ -1,5 +1,14 @@
 const noticias = [
   {
+    id: 291,
+    titulo: "Mañana se sortea el Mundial 2027: hora, bombos y posibles rivales de Argentina",
+    resumen: "El viernes 11, a las 13.30, en Río de Janeiro. Argentina está en el bombo 3 y puede caer en cualquier grupo menos el de Brasil.",
+    imagen: "https://media.losandes.com.ar/p/dbb409079b898cab405ec9671d416490/adjuntos/368/imagenes/100/760/0100760324/1200x675/smart/mundial-femenino-brasil-2027.jpg",
+    categoria: "mundial2027",
+    fecha: "10 dic 2026",
+    pagina: "manana-sorteo-mundial-femenino-2027-bombos-rivales-argentina.html"
+  },
+  {
     id: 290,
     titulo: "Boca y Talleres definen el campeón del Clausura este viernes en La Boutique",
     resumen: "Boca llega con 32 puntos y Talleres con 30. Si Boca gana o empata, será campeón; Talleres necesita ganar.",
