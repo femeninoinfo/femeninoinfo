@@ -1,5 +1,41 @@
 const noticias = [
   {
+    id: 295,
+    titulo: "Boca, campeón del Clausura, jugará el Trofeo de Campeonas ante Racing por el cupo a la Libertadores",
+    resumen: "El 19 de diciembre, Boca y Racing, campeón del Apertura, definen una nueva estrella y el único cupo argentino a la Libertadores 2027.",
+    imagen: "https://fotos.perfil.com/2026/12/12/trim/720/410/boca-vs-talleres-femenino-2375267.jpg",
+    categoria: "apertura",
+    fecha: "12 dic 2026",
+    pagina: "boca-campeon-trofeo-de-campeonas-racing-cupo-libertadores-2027.html"
+  },
+  {
+    id: 294,
+    titulo: "Boca es campeón del Clausura: empató 1-1 con Talleres con gol de Troncoso a los 40'",
+    resumen: "Talleres abrió el marcador a los 8' con gol de Primo, pero Carolina Troncoso igualó a los 40' del complemento y Boca ganó el Clausura con 33 puntos.",
+    imagen: "https://fotos.perfil.com/2026/12/12/trim/1140/641/boca-vs-talleres-femenino-2375267.jpg",
+    categoria: "apertura",
+    fecha: "12 dic 2026",
+    pagina: "boca-campeon-clausura-femenino-empate-talleres-troncoso.html"
+  },
+  {
+    id: 293,
+    titulo: "Argentina quedó en el Grupo C del Mundial con España, Australia y Malaui",
+    resumen: "La Selección de Portanova enfrentará a la campeona del mundo, a Australia y a Malaui en Brasil 2027, y buscará su primera victoria mundialista.",
+    imagen: "https://fotos.perfil.com/2026/12/11/trim/1140/641/seleccion-argentina-en-el-sorteo-del-mundial-femenino-2027-2375134.jpg",
+    categoria: "seleccion",
+    fecha: "11 dic 2026",
+    pagina: "argentina-grupo-c-espana-australia-malaui-mundial-femenino-2027.html"
+  },
+  {
+    id: 292,
+    titulo: "Quedaron definidos los grupos del Mundial Femenino 2027",
+    resumen: "Se sortearon los ocho grupos de Brasil 2027 en Río de Janeiro. España, campeona del mundo, cayó con Argentina en el Grupo C.",
+    imagen: "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758714_1296x729_16%2D9.jpg",
+    categoria: "mundial2027",
+    fecha: "11 dic 2026",
+    pagina: "mundial-femenino-2027-grupos-definidos-sorteo.html"
+  },
+  {
     id: 291,
     titulo: "Mañana se sortea el Mundial 2027: hora, bombos y posibles rivales de Argentina",
     resumen: "El viernes 11, a las 13.30, en Río de Janeiro. Argentina está en el bombo 3 y puede caer en cualquier grupo menos el de Brasil.",
