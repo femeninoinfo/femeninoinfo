@@ -1,9 +1,9 @@
 const noticias = [
   {
     id: 295,
-    titulo: "Boca, campeón del Clausura, jugará el Trofeo de Campeonas ante Racing por el cupo a la Libertadores",
-    resumen: "El 19 de diciembre, Boca y Racing, campeón del Apertura, definen una nueva estrella y el único cupo argentino a la Libertadores 2027.",
-    imagen: "https://fotos.perfil.com/2026/12/12/trim/720/410/boca-vs-talleres-femenino-2375267.jpg",
+    titulo: "Boca revirtió el séptimo puesto del Apertura y sumó su estrella 33",
+    resumen: "Del séptimo lugar al título del Clausura: el año de Boca y el Trofeo de Campeonas ante Racing, el 19 de diciembre, por el cupo a la Libertadores.",
+    imagen: "superclasico.jpg",
     categoria: "apertura",
     fecha: "12 dic 2026",
     pagina: "boca-campeon-trofeo-de-campeonas-racing-cupo-libertadores-2027.html"
