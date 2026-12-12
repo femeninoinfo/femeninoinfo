@@ -3,7 +3,7 @@ const noticias = [
     id: 295,
     titulo: "Boca revirtió el séptimo puesto del Apertura y sumó su estrella 33",
     resumen: "Del séptimo lugar al título del Clausura: el año de Boca y el Trofeo de Campeonas ante Racing, el 19 de diciembre, por el cupo a la Libertadores.",
-    imagen: "superclasico.jpg",
+    imagen: "boca-campeon-clausura-beso-trofeo.jpg",
     categoria: "apertura",
     fecha: "12 dic 2026",
     pagina: "boca-campeon-trofeo-de-campeonas-racing-cupo-libertadores-2027.html"
@@ -12,7 +12,7 @@ const noticias = [
     id: 294,
     titulo: "Boca es campeón del Clausura: empató 1-1 con Talleres con gol de Troncoso a los 40'",
     resumen: "Talleres abrió el marcador a los 8' con gol de Primo, pero Carolina Troncoso igualó a los 40' del complemento y Boca ganó el Clausura con 33 puntos.",
-    imagen: "https://fotos.perfil.com/2026/12/12/trim/1140/641/boca-vs-talleres-femenino-2375267.jpg",
+    imagen: "boca-campeon-clausura-plantel-trofeo.jpg",
     categoria: "apertura",
     fecha: "12 dic 2026",
     pagina: "boca-campeon-clausura-femenino-empate-talleres-troncoso.html"
