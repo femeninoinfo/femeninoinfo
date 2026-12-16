@@ -325,22 +325,6 @@ var ESCUDOS = (function(){
       mobEl.innerHTML = hm;
     }
 
-    // Pestañas "Sumate" a los costados de la pantalla (solo pantallas anchas)
-    if (!esClub && !document.getElementById('clubLadoIzq')) {
-      var ls = document.createElement('style');
-      ls.textContent =
-        '.club-lado{position:fixed;top:50%;z-index:900;background:#f9f64c;color:#1b0852!important;font:800 13px "DM Sans",sans-serif;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;padding:14px 10px;writing-mode:vertical-rl;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:padding .2s,background .2s}' +
-        '.club-lado:hover{background:#fffb94;padding:14px 14px}' +
-        '#clubLadoIzq{left:0;transform:translateY(-50%) rotate(180deg);border-radius:0 10px 10px 0}' +
-        '#clubLadoDer{right:0;transform:translateY(-50%);border-radius:10px 0 0 10px}' +
-        '@media(max-width:1100px){.club-lado{display:none}}';
-      document.head.appendChild(ls);
-      ['Izq', 'Der'].forEach(function(l){
-        var t = document.createElement('a');
-        t.id = 'clubLado' + l; t.className = 'club-lado'; t.href = 'club.html'; t.textContent = '💛 Sumate al Club';
-        document.body.appendChild(t);
-      });
-    }
 
     // 3) Cartel flotante: aparece al entrar, se cierra con la X y se arrastra
     var cerrado = false;
