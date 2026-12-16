@@ -882,17 +882,32 @@
     </div>
     <!-- LATERAL: campeona de América + más noticias -->
     <aside class="side-extra" id="sideExtra">
-      <div class="se-video">
-        <p class="se-head">Video: así se vivió Argentina-Uruguay</p>
-        <div class="se-frame"><iframe src="https://www.youtube.com/embed/AG3RcjZjWAw" title="Argentina camino al Mundial: así se vivió el amistoso contra Uruguay" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-      </div>
-      <div class="se-video">
-        <p class="se-head">Video: sorteo y entradas del Mundial</p>
-        <div class="se-frame"><iframe src="https://www.youtube.com/embed/p6ztGksKbqQ" title="Mundial Brasil 2027: fecha de sorteo y entradas a la venta" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-      </div>
+      <a class="mb-banner mb-cuenta" href="mundial-2027.html">
+        <span class="mb-tag">★ Mundial Femenino Brasil 2027</span>
+        <span class="mb-num" id="mbDias">—</span>
+        <span class="mb-lbl">días para el inicio · 24 de junio</span>
+        <span class="mb-cta">Todo el Mundial →</span>
+      </a>
+      <a class="mb-banner mb-grupo" href="argentina-grupo-c-espana-australia-malaui-mundial-femenino-2027.html">
+        <span class="mb-tag">Camino al Mundial</span>
+        <span class="mb-t">Argentina, en el Grupo C con España, Australia y Malaui</span>
+        <span class="mb-cta">Leer la nota →</span>
+      </a>
     </aside>
   </div>
 </section>
+<style>
+.mb-banner{display:flex;flex-direction:column;justify-content:center;gap:6px;flex:1;border-radius:12px;padding:18px 20px;text-decoration:none;color:#fff;border:2px solid #f9f64c;transition:transform .15s}
+.mb-banner:hover{transform:translateY(-2px)}
+.mb-cuenta{background:linear-gradient(135deg,#1d0a55,#4b22a8)}
+.mb-grupo{background:linear-gradient(135deg,#4b22a8,#2f1280)}
+.mb-tag{align-self:flex-start;background:#f9f64c;color:#1b0852;font:800 10px 'DM Sans',sans-serif;letter-spacing:1.3px;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+.mb-num{font-family:'Bebas Neue',sans-serif;font-size:64px;line-height:1;color:#f9f64c;letter-spacing:1px}
+.mb-lbl{font:600 13px 'DM Sans',sans-serif;color:#e6dcff}
+.mb-t{font:800 19px/1.25 'DM Sans',sans-serif;color:#fff}
+.mb-cta{font:800 13px 'DM Sans',sans-serif;color:#fffb94;margin-top:2px}
+</style>
+<script>(function(){var d=Math.ceil((new Date(2027,5,24)-new Date())/864e5);var e=document.getElementById('mbDias');if(e)e.textContent=d>0?d:'¡Ya empezó!'})();</script>
 <style>
 .side-extra{display:flex;flex-direction:column;gap:12px;order:5;min-width:0}
 .se-campeon{position:relative;display:block;height:250px;border-radius:12px;overflow:hidden;text-decoration:none;background:#1d0a55;border:2px solid #f9f64c}
@@ -1151,9 +1166,9 @@ document.addEventListener('DOMContentLoaded',function(){
       </div>
     </div>
     <style>
-    .lib-row{display:grid;grid-template-columns:1.45fr 1fr;gap:18px;align-items:stretch;margin-top:8px}
-    .lib-row .vid-wrap{margin:0;max-width:none;display:flex}
-    .lib-row .vid-box{height:100%;aspect-ratio:auto;min-height:260px}
+    .lib-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;margin-top:8px}
+    .lib-row .vid-wrap{margin:0;max-width:none;display:block}
+    .lib-row .vid-box{height:auto;aspect-ratio:16/9;min-height:0}
     #gridLibertadoresSec{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:14px;overflow:visible;padding:0}
     #gridLibertadoresSec .home-cat-card{flex:none;height:auto;min-height:150px}
     #gridLibertadoresSec .home-cat-card:nth-child(n+5){display:none}

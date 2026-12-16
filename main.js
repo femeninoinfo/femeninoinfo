@@ -286,7 +286,9 @@ var ESCUDOS = (function(){
       '.header .nav a::after{left:8px!important;right:8px!important}' +
       '.header .nav a[href="mundial-2027.html"]{margin-left:8px!important;padding:9px 14px!important}' +
       '.header .nav a.nav-club{padding:9px 16px!important;margin-left:6px!important;font-weight:800!important;letter-spacing:.6px!important;background:#4b22a8!important;color:#fffb94!important;border:2px solid #f9f64c!important;border-radius:999px!important}' +
-      '.header .nav a.nav-club:hover{background:#f9f64c!important;color:#1b0852!important}' +
+      '.header .nav a.nav-club{font-size:14px!important;font-weight:900!important;letter-spacing:1.5px!important;padding:10px 22px!important;animation:sumatePulse 1.8s ease-in-out infinite}' +
+      '@keyframes sumatePulse{0%,100%{box-shadow:0 0 0 0 rgba(249,246,76,.7);transform:scale(1)}50%{box-shadow:0 0 0 10px rgba(249,246,76,0);transform:scale(1.07)}}' +
+      '.header .nav a.nav-club:hover{background:#f9f64c!important;color:#1b0852!important;animation:none}' +
       '.header .nav a.nav-club::after{display:none!important}' +
       '.header-inner{max-width:1360px!important;gap:14px!important;padding:0 16px!important}' +
       '.brand-name{white-space:nowrap}';
@@ -313,11 +315,11 @@ var ESCUDOS = (function(){
       ITEMS.forEach(function(it){
         h += '<a href="' + it[0] + '"' + (it[0] === activo ? ' style="color:#e8c552"' : '') + '>' + it[1] + '</a>';
       });
-      h += '<a class="nav-club" href="club.html">💛 Sumate</a>';
+      h += '<a class="nav-club" href="club.html">SUMATE</a>';
       navEl.innerHTML = h;
     }
     if (mobEl) {
-      var hm = '<a class="nav-club" href="club.html" onclick="toggleMenu()">💛 Sumate al Club</a>';
+      var hm = '<a class="nav-club" href="club.html" onclick="toggleMenu()">SUMATE</a>';
       ITEMS.forEach(function(it){ hm += '<a href="' + it[0] + '" onclick="toggleMenu()">' + it[1] + '</a>'; });
       hm += '<a class="nav-trabaja" href="#trabaja" onclick="toggleMenu()">Trabajá con nosotros</a>';
       mobEl.innerHTML = hm;
