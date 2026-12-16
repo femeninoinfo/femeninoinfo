@@ -1,5 +1,23 @@
 const noticias = [
   {
+    id: 297,
+    titulo: "Ya están a la venta las entradas para Boca-Racing por el Trofeo de Campeonas",
+    resumen: "Generales a $10.000 y plateas a $20.000, solo por Deportick. El partido es el sábado 19 de diciembre en Quilmes.",
+    imagen: "boca-campeon-clausura-beso-trofeo.jpg",
+    categoria: "apertura",
+    fecha: "16 dic 2026",
+    pagina: "boca-racing-entradas-trofeo-de-campeonas-femenino-deportick-precios.html"
+  },
+  {
+    id: 296,
+    titulo: "Boca y Racing definen el Trofeo de Campeonas en el estadio de Quilmes",
+    resumen: "El sábado 19 de diciembre, en el Centenario Ciudad de Quilmes, se juega el título y el único cupo argentino a la Libertadores 2027.",
+    imagen: "boca-campeon-clausura-plantel-trofeo.jpg",
+    categoria: "apertura",
+    fecha: "16 dic 2026",
+    pagina: "boca-racing-trofeo-de-campeonas-femenino-sabado-19-diciembre-estadio-quilmes.html"
+  },
+  {
     id: 295,
     titulo: "Boca revirtió el séptimo puesto del Apertura y sumó su estrella 33",
     resumen: "Del séptimo lugar al título del Clausura: el año de Boca y el Trofeo de Campeonas ante Racing, el 19 de diciembre, por el cupo a la Libertadores.",
