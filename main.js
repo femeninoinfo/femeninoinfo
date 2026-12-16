@@ -246,7 +246,7 @@ var ESCUDOS = (function(){
   var cortar = Math.ceil((mitad.length - 1) / 2);
   html = campeon + mitad.slice(0, cortar).join('</a>') + '</a>' + club + mitad.slice(cortar).join('</a>');
   st.textContent += '.tick-campeon{background:#f9f64c!important;border-right:0!important}.tick-camp-txt{color:#1b0852;font:800 14px "DM Sans",sans-serif;letter-spacing:.5px;white-space:nowrap}' +
-    '.tick-club{background:#4b22a8!important}.tick-club-txt{color:#fffb94;font:800 13px "DM Sans",sans-serif;white-space:nowrap;letter-spacing:.4px}';
+    '.tick-club{background:#4b22a8!important;border-radius:999px;margin:0 18px!important;padding:8px 22px!important;border:1.5px solid #f9f64c}.tick-club-txt{color:#fffb94;font:800 13px "DM Sans",sans-serif;white-space:nowrap;letter-spacing:.4px}';
   tr.innerHTML = html + html;
   // Sección completa en Fútbol Argentino (botón "Ver todo")
   var f = document.getElementById('fechaGrid');
@@ -281,16 +281,107 @@ var ESCUDOS = (function(){
       '@media(max-width:600px){.club-nota-in{flex-direction:column;align-items:flex-start}}';
     document.head.appendChild(st);
 
-    // 1) Botón en el menú
-    var nav = document.querySelector('.header .nav');
-    if (nav && !nav.querySelector('.nav-club')) {
-      var a = document.createElement('a'); a.className = 'nav-club'; a.href = 'club.html'; a.textContent = '💛 Sumate al Club';
-      nav.appendChild(a);
+    // 1) Menú: se achica para que entre todo (el Club va en el cartel flotante; en celular, en el menú)
+    st.textContent += '.header .nav a{padding:8px 8px!important;font-size:12px!important;letter-spacing:.4px!important}' +
+      '.header .nav a::after{left:8px!important;right:8px!important}' +
+      '.header .nav a[href="mundial-2027.html"]{margin-left:8px!important;padding:9px 14px!important}' +
+      '.header .nav a.nav-club{padding:9px 16px!important;margin-left:6px!important;font-weight:800!important;letter-spacing:.6px!important;background:#4b22a8!important;color:#fffb94!important;border:2px solid #f9f64c!important;border-radius:999px!important}' +
+      '.header .nav a.nav-club:hover{background:#f9f64c!important;color:#1b0852!important}' +
+      '.header .nav a.nav-club::after{display:none!important}' +
+      '.header-inner{max-width:1360px!important;gap:14px!important;padding:0 16px!important}' +
+      '.brand-name{white-space:nowrap}';
+    // Menú igual en TODAS las páginas
+    var ITEMS = [
+      ['libertadores-femenina.html', 'Libertadores'],
+      ['futbol-argentino.html', 'Fútbol Argentino'],
+      ['seleccion-argentina.html', 'Selección Argentina'],
+      ['internacional.html', 'Internacional'],
+      ['streaming.html', 'Streaming'],
+      ['videos.html', 'Videos'],
+      ['mundial-2027.html', 'Mundial 2027']
+    ];
+    var navEl = document.querySelector('.header .nav');
+    var mobEl = document.getElementById('navMobile');
+    var activo = '';
+    if (navEl) {
+      var act = navEl.querySelector('a[style*="e8c552"]');
+      if (act) activo = act.getAttribute('href');
+      // El buscador pasa afuera del menú, siempre en el mismo lugar
+      var lupa = navEl.querySelector('.search-toggle');
+      if (lupa) { var hi = navEl.parentNode; hi.insertBefore(lupa, hi.querySelector('.menu-toggle')); }
+      var h = '';
+      ITEMS.forEach(function(it){
+        h += '<a href="' + it[0] + '"' + (it[0] === activo ? ' style="color:#e8c552"' : '') + '>' + it[1] + '</a>';
+      });
+      h += '<a class="nav-club" href="club.html">💛 Sumate</a>';
+      navEl.innerHTML = h;
     }
-    var mob = document.getElementById('navMobile');
-    if (mob && !mob.querySelector('.nav-club')) {
-      var m = document.createElement('a'); m.className = 'nav-club'; m.href = 'club.html'; m.textContent = '💛 Sumate al Club';
-      mob.appendChild(m);
+    if (mobEl) {
+      var hm = '<a class="nav-club" href="club.html" onclick="toggleMenu()">💛 Sumate al Club</a>';
+      ITEMS.forEach(function(it){ hm += '<a href="' + it[0] + '" onclick="toggleMenu()">' + it[1] + '</a>'; });
+      hm += '<a class="nav-trabaja" href="#trabaja" onclick="toggleMenu()">Trabajá con nosotros</a>';
+      mobEl.innerHTML = hm;
+    }
+
+    // Pestañas "Sumate" a los costados de la pantalla (solo pantallas anchas)
+    if (!esClub && !document.getElementById('clubLadoIzq')) {
+      var ls = document.createElement('style');
+      ls.textContent =
+        '.club-lado{position:fixed;top:50%;z-index:900;background:#f9f64c;color:#1b0852!important;font:800 13px "DM Sans",sans-serif;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;padding:14px 10px;writing-mode:vertical-rl;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:padding .2s,background .2s}' +
+        '.club-lado:hover{background:#fffb94;padding:14px 14px}' +
+        '#clubLadoIzq{left:0;transform:translateY(-50%) rotate(180deg);border-radius:0 10px 10px 0}' +
+        '#clubLadoDer{right:0;transform:translateY(-50%);border-radius:10px 0 0 10px}' +
+        '@media(max-width:1100px){.club-lado{display:none}}';
+      document.head.appendChild(ls);
+      ['Izq', 'Der'].forEach(function(l){
+        var t = document.createElement('a');
+        t.id = 'clubLado' + l; t.className = 'club-lado'; t.href = 'club.html'; t.textContent = '💛 Sumate al Club';
+        document.body.appendChild(t);
+      });
+    }
+
+    // 3) Cartel flotante: aparece al entrar, se cierra con la X y se arrastra
+    var cerrado = false;
+    try { cerrado = sessionStorage.getItem('clubCerrado') === '1'; } catch (e) {}
+    if (!esClub && !cerrado && !document.getElementById('clubFlotante')) {
+      var fs = document.createElement('style');
+      fs.textContent =
+        '#clubFlotante{position:fixed;right:20px;bottom:20px;z-index:9999;width:300px;max-width:calc(100vw - 24px);background:linear-gradient(135deg,#2f1280,#4b22a8);border:2px solid #f9f64c;border-radius:16px;padding:16px 18px 16px;box-shadow:0 14px 40px rgba(0,0,0,.45);font-family:"DM Sans",sans-serif;touch-action:none;cursor:grab;user-select:none;animation:clubEntra .5s ease-out}' +
+        '#clubFlotante.arrastrando{cursor:grabbing;opacity:.95}' +
+        '@keyframes clubEntra{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}' +
+        '#clubFlotante .cf-x{position:absolute;top:6px;right:8px;width:28px;height:28px;border:0;border-radius:50%;background:rgba(255,255,255,.15);color:#fff;font-size:16px;line-height:1;cursor:pointer}' +
+        '#clubFlotante .cf-x:hover{background:#f9f64c;color:#1b0852}' +
+        '#clubFlotante .cf-tag{display:inline-block;background:#f9f64c;color:#1b0852;font-weight:800;font-size:10px;letter-spacing:1.4px;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:8px}' +
+        '#clubFlotante p{color:#fff;font-weight:700;font-size:15px;line-height:1.35;margin:0 0 12px;padding-right:18px}' +
+        '#clubFlotante a.cf-btn{display:block;text-align:center;background:#f9f64c;color:#1b0852;font-weight:800;font-size:15px;padding:11px 16px;border-radius:999px;text-decoration:none}' +
+        '#clubFlotante a.cf-btn:hover{background:#fffb94}';
+      document.head.appendChild(fs);
+      var f = document.createElement('div');
+      f.id = 'clubFlotante';
+      f.innerHTML = '<button class="cf-x" aria-label="Cerrar">✕</button><span class="cf-tag">Femeninoinfo Club</span><p>5 luquitas para bancar el fútbol femenino, la cobertura y los vlogs. ¡Copate, sumate!</p><a class="cf-btn" href="club.html">Sumate al Club</a>';
+      setTimeout(function(){ document.body.appendChild(f); }, 900);
+      f.querySelector('.cf-x').addEventListener('click', function(e){
+        e.stopPropagation(); f.remove();
+        try { sessionStorage.setItem('clubCerrado', '1'); } catch (er) {}
+      });
+      // Arrastrar (mouse y dedo)
+      var dx = 0, dy = 0, mov = false;
+      f.addEventListener('pointerdown', function(e){
+        if (e.target.closest('.cf-x') || e.target.closest('.cf-btn')) return;
+        var r = f.getBoundingClientRect();
+        dx = e.clientX - r.left; dy = e.clientY - r.top; mov = true;
+        f.style.right = 'auto'; f.style.bottom = 'auto'; f.style.left = r.left + 'px'; f.style.top = r.top + 'px';
+        f.classList.add('arrastrando'); f.setPointerCapture(e.pointerId);
+      });
+      f.addEventListener('pointermove', function(e){
+        if (!mov) return;
+        var x = Math.max(0, Math.min(window.innerWidth - f.offsetWidth, e.clientX - dx));
+        var y = Math.max(0, Math.min(window.innerHeight - f.offsetHeight, e.clientY - dy));
+        f.style.left = x + 'px'; f.style.top = y + 'px';
+      });
+      function soltar(){ mov = false; f.classList.remove('arrastrando'); }
+      f.addEventListener('pointerup', soltar);
+      f.addEventListener('pointercancel', soltar);
     }
 
     // 2) Cartel al final de cada nota (páginas con .art-wrap)
