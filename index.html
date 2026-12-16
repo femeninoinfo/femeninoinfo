@@ -1019,10 +1019,12 @@ document.addEventListener('DOMContentLoaded',function(){
 <!-- VLOGS EN CANCHAS -->
 <section id="vlogs" style="background:#12053a;padding:32px 24px 44px;border-bottom:1px solid #2f1280;">
   <style>
-    .vlogs-wrap{position:relative;max-width:1000px;margin:0 auto}
+    .vlogs-wrap{position:relative;max-width:1280px;margin:0 auto}
     .vlogs-grid{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none}
     .vlogs-grid::-webkit-scrollbar{display:none}
-    .vlogs-grid .vlog-card{flex:0 0 calc((100% - 32px)/3);scroll-snap-align:start}
+    .vlogs-grid .vlog-card{flex:0 0 calc((100% - 48px)/4);scroll-snap-align:start}
+    @media(min-width:1650px){.vlogs-wrap{max-width:1560px}.vlogs-grid .vlog-card{flex-basis:calc((100% - 64px)/5)}}
+    @media(max-width:1100px){.vlogs-grid .vlog-card{flex-basis:calc((100% - 32px)/3)}}
     .vlogs-grid .vlog-tit{font-size:12.5px;padding:9px 11px}
     .vlogs-nav{position:absolute;top:calc(9.4% - 20px);width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;font-size:22px;cursor:pointer;z-index:2;line-height:1}
     .vlogs-nav:hover{background:#f9f64c;color:#1b0852}
