@@ -23,12 +23,12 @@ var TABLAS = {
   clausura: {
     titulo: 'Clausura 2026',
     campeon: 'Boca',
-    nota: 'Boca campeón con 33 puntos. Datos al 13 de diciembre; los partidos de la fecha 15 que no figuran se actualizan al confirmarse.',
+    nota: 'Torneo finalizado. Boca campeón con 33 puntos, fecha 15 (13 de diciembre de 2026).',
     filas: [
-      ['Boca',15,17,33],['San Lorenzo',15,23,31],['Talleres',15,14,31],['Banfield',14,11,28],
-      ['San Luis FC',15,3,27],['Racing',15,14,24],['Belgrano',14,7,21],['Ferro',14,3,20],
-      ['River',14,-3,20],['SAT',14,-2,20],['Lanús',15,-11,19],['Unión',14,-10,13],
-      ['Gimnasia',14,-13,11],['Huracán',14,-10,10],['Independiente',14,-23,9],["Newell's",14,-20,5]
+      ['Boca',15,17,33],['San Lorenzo',15,23,31],['Talleres',15,14,31],['Banfield',15,11,29],
+      ['San Luis FC',15,3,27],['Racing',15,14,24],['River',15,0,23],['Belgrano',15,4,21],
+      ['Ferro',15,3,21],['SAT',15,-2,21],['Lanús',15,-11,19],['Gimnasia',15,-12,14],
+      ['Unión',15,-11,13],['Huracán',15,-10,11],['Independiente',15,-24,9],["Newell's",15,-19,8]
     ]
   },
   apertura: {
@@ -46,12 +46,12 @@ var TABLAS = {
     titulo: 'Tabla Anual 2026',
     campeon: 'San Lorenzo',
     descienden: ['Unión',"Newell's"],
-    nota: 'San Lorenzo, líder de la tabla anual con 66 puntos. Unión y Newell\'s descienden con 16. Posiciones 5 a 14 con datos provisorios hasta confirmar la fecha 15.',
+    nota: 'Temporada finalizada. San Lorenzo, líder de la tabla anual con 66 puntos. Unión y Newell\'s descienden a la Primera B con 16.',
     filas: [
       ['San Lorenzo',30,44,66],['Racing',30,40,62],['Talleres',30,25,57],['Boca',30,21,56],
-      ['Banfield',29,7,50],['River',29,12,49],['Belgrano',29,9,46],['San Luis FC',30,3,43],
-      ['SAT',29,-1,40],['Ferro',29,3,39],['Gimnasia',29,-11,36],['Lanús',30,-24,34],
-      ['Huracán',29,-18,24],['Independiente',29,-38,22],['Unión',30,-35,16],["Newell's",30,-37,16]
+      ['River',30,15,52],['Banfield',30,7,51],['Belgrano',30,6,46],['San Luis FC',30,3,43],
+      ['SAT',30,-1,41],['Ferro',30,3,40],['Gimnasia',30,-10,39],['Lanús',30,-24,34],
+      ['Huracán',30,-18,25],['Independiente',30,-39,22],['Unión',30,-36,16],["Newell's",30,-36,16]
     ]
   }
 };

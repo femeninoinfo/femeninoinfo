@@ -3,7 +3,7 @@ const noticias = [
     id: 297,
     titulo: "Ya están a la venta las entradas para Boca-Racing por el Trofeo de Campeonas",
     resumen: "Generales a $10.000 y plateas a $20.000, solo por Deportick. El partido es el sábado 19 de diciembre en Quilmes.",
-    imagen: "boca-campeon-clausura-beso-trofeo.jpg",
+    imagen: "https://upload.wikimedia.org/wikipedia/commons/0/0a/Quilmes_Cancha_Partido.jpg",
     categoria: "apertura",
     fecha: "16 dic 2026",
     pagina: "boca-racing-entradas-trofeo-de-campeonas-femenino-deportick-precios.html"

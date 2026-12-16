@@ -180,17 +180,22 @@ document.addEventListener('click', function(e) {
 // ── Resultados de la fecha (única fuente: ticker de todas las páginas + sección "Fecha 14") ──
 // Para actualizar: cambiar FECHA_ACTUAL (acá) y se actualiza en todo el sitio.
 var FECHA_ACTUAL = {
-  titulo: 'CLAUSURA · FECHA 14',
-  corto: 'F14',
+  titulo: 'CLAUSURA · CIERRE DEL TORNEO',
+  corto: 'F15',
   partidos: [
-    ['San Luis FC', 1, 2, 'San Lorenzo'],
-    ['Boca', 2, 0, 'Ferro'],
-    ['SAT', 3, 2, 'River'],
-    ['Unión', 1, 4, 'Racing'],
-    ['Huracán', 1, 1, 'Gimnasia'],
-    ['Lanús', 1, 0, 'Talleres'],
-    ['Belgrano', 0, 0, 'Banfield'],
-    ['Independiente', 1, 2, "Newell's"]
+    ["Newell's", 2, 1, 'Unión'],
+    ['Gimnasia', 1, 0, 'Independiente'],
+    ['Banfield', 1, 1, 'Huracán'],
+    ['Ferro', 1, 1, 'SAT'],
+    ['Racing', 1, 2, 'San Luis FC'],
+    ['Talleres', 1, 1, 'Boca'],
+    ['River', 4, 1, 'Belgrano'],
+    ['San Lorenzo', 6, 0, 'Lanús']
+  ],
+  // Partidos pendientes jugados después (solo en la barra en movimiento)
+  extras: [
+    ['River', 0, 2, 'Talleres'],
+    ['San Lorenzo', 6, 0, 'River']
   ]
 };
 var ESCUDOS = (function(){
@@ -232,6 +237,16 @@ var ESCUDOS = (function(){
     var score = pend ? '<span class="tick-score">vs</span>' : '<span class="tick-score">'+p[1]+'<span class="tick-sep">-</span>'+p[2]+'</span>';
     html += '<a class="tick-card" href="futbol-argentino.html#fecha-14">'+eq(p[0])+'<span class="tk-mid">'+score+'<em>'+(pend ? 'Por jugar · '+p[4] : 'Final')+'</em></span>'+eq(p[3])+'</a>';
   });
+  (FECHA_ACTUAL.extras || []).forEach(function(p){
+    html += '<a class="tick-card" href="futbol-argentino.html">'+eq(p[0])+'<span class="tk-mid"><span class="tick-score">'+p[1]+'<span class="tick-sep">-</span>'+p[2]+'</span><em>Final</em></span>'+eq(p[3])+'</a>';
+  });
+  var campeon = '<span class="tick-card tick-campeon"><img src="'+ESCUDOS['Boca']+'" class="tick-escudo" alt="Boca"><span class="tick-camp-txt">🏆 BOCA CAMPEÓN CLAUSURA 2026</span></span>';
+  var club = '<a class="tick-card tick-club" href="club.html"><span class="tick-club-txt">💛 FEMENINOINFO CLUB · Sumate por $5.000 al mes</span></a>';
+  var mitad = html.split('</a>');
+  var cortar = Math.ceil((mitad.length - 1) / 2);
+  html = campeon + mitad.slice(0, cortar).join('</a>') + '</a>' + club + mitad.slice(cortar).join('</a>');
+  st.textContent += '.tick-campeon{background:#f9f64c!important;border-right:0!important}.tick-camp-txt{color:#1b0852;font:800 14px "DM Sans",sans-serif;letter-spacing:.5px;white-space:nowrap}' +
+    '.tick-club{background:#4b22a8!important}.tick-club-txt{color:#fffb94;font:800 13px "DM Sans",sans-serif;white-space:nowrap;letter-spacing:.4px}';
   tr.innerHTML = html + html;
   // Sección completa en Fútbol Argentino (botón "Ver todo")
   var f = document.getElementById('fechaGrid');
@@ -247,6 +262,56 @@ var ESCUDOS = (function(){
     });
     f.innerHTML = g;
   }
+})();
+
+// ── Femeninoinfo Club: botón en el menú + cartel al final de cada nota ─────────
+(function(){
+  function init(){
+    var esClub = /club\.html/.test(location.pathname);
+    var st = document.createElement('style');
+    st.textContent =
+      '.nav a.nav-club{background:#f9f64c;color:#1b0852!important;font-weight:800;padding:7px 14px;border-radius:999px;text-decoration:none!important;white-space:nowrap}' +
+      '.nav a.nav-club{order:100}.nav a.nav-club:hover{background:#fffb94}' +
+      '.nav-mobile a.nav-club{background:#f9f64c;color:#1b0852!important;font-weight:800;text-align:center;border-radius:10px;margin:6px 12px}' +
+      '.club-nota{max-width:760px;margin:28px auto;padding:0 16px}' +
+      '.club-nota-in{background:linear-gradient(120deg,#2f1280,#4b22a8);border:2px solid #f9f64c;border-radius:16px;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}' +
+      '.club-nota-tag{display:inline-block;background:#f9f64c;color:#1b0852;font:800 11px "DM Sans",sans-serif;letter-spacing:1.5px;text-transform:uppercase;padding:4px 12px;border-radius:999px;margin-bottom:8px}' +
+      '.club-nota-in p{color:#fff;font:700 17px/1.4 "DM Sans",sans-serif;margin:0;max-width:440px}' +
+      '.club-nota-in a.club-nota-btn{background:#f9f64c;color:#1b0852;font:800 15px "DM Sans",sans-serif;padding:12px 26px;border-radius:999px;text-decoration:none;white-space:nowrap}' +
+      '@media(max-width:600px){.club-nota-in{flex-direction:column;align-items:flex-start}}';
+    document.head.appendChild(st);
+
+    // 1) Botón en el menú
+    var nav = document.querySelector('.header .nav');
+    if (nav && !nav.querySelector('.nav-club')) {
+      var a = document.createElement('a'); a.className = 'nav-club'; a.href = 'club.html'; a.textContent = '💛 Sumate al Club';
+      nav.appendChild(a);
+    }
+    var mob = document.getElementById('navMobile');
+    if (mob && !mob.querySelector('.nav-club')) {
+      var m = document.createElement('a'); m.className = 'nav-club'; m.href = 'club.html'; m.textContent = '💛 Sumate al Club';
+      mob.appendChild(m);
+    }
+
+    // 2) Cartel al final de cada nota (páginas con .art-wrap)
+    var art = document.querySelector('.art-wrap');
+    if (art && !esClub && !document.querySelector('.club-nota')) {
+      var textos = [
+        '¿Te gustó esta nota? Ayudanos a seguir yendo a las canchas.',
+        'Contamos el fútbol femenino con los pies en la cancha. Sumate al Club.',
+        '5 luquitas para bancar el fútbol femenino, la cobertura y los vlogs. ¡Copate!'
+      ];
+      var n = 0, s = (location.pathname || '');
+      for (var i = 0; i < s.length; i++) n += s.charCodeAt(i);
+      var box = document.createElement('section');
+      box.className = 'club-nota';
+      box.innerHTML = '<div class="club-nota-in"><div><span class="club-nota-tag">Femeninoinfo Club</span><p>' + textos[n % textos.length] + '</p></div><a class="club-nota-btn" href="club.html">Sumate al Club</a></div>';
+      var ref = document.querySelector('.seguir-leyendo');
+      if (ref && ref.parentNode) ref.parentNode.insertBefore(box, ref);
+      else art.parentNode.insertBefore(box, art.nextSibling);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
 
 // ── Animación scroll ──────────────────────────────────────────────────────────

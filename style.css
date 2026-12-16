@@ -520,3 +520,27 @@ body .header { background: #1d0a55 !important; border-bottom: 2px solid #f9f64c 
 .videos-nota { background: #12053a; border-top-color: #2f1280; }
 .vn-chip { background: #2f1280; border-color: #4b22a8; }
 .vn-chip:hover { background: rgba(249,246,76,.15); }
+
+/* ---- MENU: secciones como texto limpio + Mundial 2027 destacado ---- */
+.header-inner { gap: 20px; }
+.nav { margin-left: auto; gap: 4px; align-items: center; }
+.nav a { background: none !important; border-radius: 6px; padding: 8px 12px; color: #d9ccf7; font-size: 12.5px; font-weight: 600; letter-spacing: .8px; text-transform: uppercase; position: relative; }
+.nav a::after { content: ''; position: absolute; left: 12px; right: 12px; bottom: 2px; height: 2px; background: #f9f64c; transform: scaleX(0); transform-origin: left; transition: transform .2s; }
+.nav a:hover { color: #fff; background: none; }
+.nav a:hover::after { transform: scaleX(1); }
+/* pagina actual */
+.nav a[style*="e8c552"] { background: none !important; color: #f9f64c !important; border-radius: 6px; }
+.nav a[style*="e8c552"]::after { transform: scaleX(1); }
+/* Mundial 2027: boton destacado, siempre al final */
+.nav a[href="mundial-2027.html"] { order: 99; margin-left: 14px; padding: 9px 18px; background: #f9f64c !important; color: #1b0852 !important; font-weight: 800; letter-spacing: .9px; border-radius: 999px; box-shadow: 0 0 0 0 rgba(249,246,76,.55); animation: mundialPulse 2.6s ease-in-out infinite; }
+.nav a[href="mundial-2027.html"]::before { content: '\2605'; margin-right: 7px; font-size: 12px; }
+.nav a[href="mundial-2027.html"]::after { display: none; }
+.nav a[href="mundial-2027.html"]:hover { background: #fffb94 !important; color: #1b0852 !important; transform: translateY(-1px); }
+@keyframes mundialPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(249,246,76,.45); } 50% { box-shadow: 0 0 0 7px rgba(249,246,76,0); } }
+/* menu mobile */
+.nav-mobile { gap: 4px; padding: 12px 20px 18px; }
+.nav-mobile a { padding: 12px 4px; font-size: 15px; font-weight: 700; color: #e6dcff; border-bottom: 1px solid rgba(201,184,245,.14); }
+.nav-mobile a[href="mundial-2027.html"] { order: -1; background: #f9f64c; color: #1b0852 !important; border-radius: 12px; padding: 14px 16px; margin-bottom: 8px; border-bottom: 0; text-align: center; font-weight: 800; letter-spacing: .6px; }
+.nav-mobile a[href="mundial-2027.html"]::before { content: '\2605  '; }
+.nav-mobile.open { display: flex; }
+@media (max-width: 1100px) and (min-width: 901px) { .nav a { padding: 8px 8px; font-size: 11.5px; } .nav a[href="mundial-2027.html"] { margin-left: 8px; padding: 8px 14px; } }
