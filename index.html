@@ -10,11 +10,11 @@
   <link rel="stylesheet" href="style.css"/>
   <style>
     html, body {
-      background-color: #060010;
+      background-color: #07031c;
       background-image:
-        radial-gradient(circle at 20% 30%, rgba(200,0,255,0.20), transparent 42%),
+        radial-gradient(circle at 20% 30%, rgba(249,246,76,0.20), transparent 42%),
         radial-gradient(circle at 80% 70%, rgba(122,0,184,0.16), transparent 46%),
-        radial-gradient(circle at 50% 50%, rgba(200,0,255,0.08), transparent 60%);
+        radial-gradient(circle at 50% 50%, rgba(249,246,76,0.08), transparent 60%);
       background-size: 200% 200%;
       background-attachment: fixed;
       animation: violetGlow 22s ease-in-out infinite alternate;
@@ -25,18 +25,18 @@
       100% { background-position: 60% 20%, 40% 80%, 40% 60%; }
     }
     .site-boxed { max-width:1400px; margin:0 auto; background:transparent; }
-    .portal-hero { background:#0a000f; border-bottom:2px solid #3d0066; position:relative; overflow:hidden; }
-    .portal-hero::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg,transparent 0%,rgba(200,0,255,0.03) 50%,transparent 100%); background-size:100% 200%; animation:sweepV 12s linear infinite; pointer-events:none; z-index:0; }
+    .portal-hero { background:#0c0430; border-bottom:2px solid #2f1280; position:relative; overflow:hidden; }
+    .portal-hero::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg,transparent 0%,rgba(249,246,76,0.03) 50%,transparent 100%); background-size:100% 200%; animation:sweepV 12s linear infinite; pointer-events:none; z-index:0; }
     @keyframes sweepV { 0%{background-position:0 200%} 100%{background-position:0 -200%} }
     /* TABLA COLORES */
     .tabla-pos tr.lider td { background:rgba(26,92,42,0.10) !important; color:#0a3d18 !important; border:none; font-family:'DM Sans',sans-serif; }
     .tabla-pos tr.lider td strong { color:#0a3d18 !important; background:rgba(26,92,42,0.22) !important; font-family:'DM Sans',sans-serif; font-weight:700; font-size:14px; padding:2px 8px; border-radius:4px; }
     .tabla-pos tr.descenso td { background:rgba(139,20,20,0.08) !important; color:#7a1414 !important; border:none; font-family:'DM Sans',sans-serif; }
     .tabla-pos tr.descenso td strong { color:#7a1414 !important; background:rgba(139,20,20,0.18) !important; font-family:'DM Sans',sans-serif; font-weight:700; font-size:14px; padding:2px 8px; border-radius:4px; }
-    .tabla-pos td strong { font-family:'Bebas Neue',sans-serif; font-size:15px; color:#e066ff; background:rgba(200,0,255,0.15); padding:1px 5px; border-radius:4px; }
+    .tabla-pos td strong { font-family:'Bebas Neue',sans-serif; font-size:15px; color:#fffb94; background:rgba(249,246,76,0.15); padding:1px 5px; border-radius:4px; }
     /* TICKER */
-    .ticker-wrap { background:#1a0035; border-bottom:2px solid #c800ff; position:relative; z-index:5; overflow:hidden; height:76px; display:flex; align-items:stretch; }
-    .ticker-label { background:#3d0066; padding:0 18px; display:flex; align-items:center; gap:10px; flex-shrink:0; z-index:2; }
+    .ticker-wrap { background:#1d0a55; border-bottom:2px solid #f9f64c; position:relative; z-index:5; overflow:hidden; height:76px; display:flex; align-items:stretch; }
+    .ticker-label { background:#2f1280; padding:0 18px; display:flex; align-items:center; gap:10px; flex-shrink:0; z-index:2; }
     .ticker-logo { width:24px; height:24px; object-fit:contain; filter:brightness(1.3); }
     .ticker-label span { font-family:'DM Sans',sans-serif; font-weight:700; font-size:12px; letter-spacing:0.5px; color:#fff; white-space:nowrap; }
     .ticker-label-short { display:none; }
@@ -44,8 +44,8 @@
     .ticker-track { display:flex; align-items:center; white-space:nowrap; animation:tickerScroll 40s linear infinite; will-change:transform; }
     @keyframes tickerScroll { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
     .tick-card { display:inline-flex; align-items:center; gap:14px; padding:8px 22px; margin:0; white-space:nowrap; flex-shrink:0; border-right:1px solid rgba(255,255,255,0.15); }
-    .tick-campeon { background:linear-gradient(90deg,#0a7a3a,#12a050); border-right:0; }
-    .tick-camp-txt { font-family:'DM Sans',sans-serif; font-weight:800; font-size:16px; letter-spacing:.8px; color:#fff; }
+    .tick-campeon { background:#f9f64c; border-right:0; }
+    .tick-camp-txt { font-family:'DM Sans',sans-serif; font-weight:800; font-size:16px; letter-spacing:.8px; color:#1b0852; }
     .tick-escudo { width:44px; height:44px; object-fit:contain; flex-shrink:0; }
     .tick-card .tick-score { font-family:'DM Sans',sans-serif; font-weight:700; font-size:26px; color:#fff; padding:0 4px; min-width:56px; text-align:center; display:inline-flex; align-items:center; gap:5px; }
     .tick-card .tick-sep { font-size:13px; font-weight:400; color:rgba(255,255,255,0.25); }
@@ -56,23 +56,23 @@
     .portal-inner { max-width:1280px; margin:0 auto; padding:20px 24px; display:grid; grid-template-columns:1fr 260px 340px; gap:16px; align-items:start; position:relative; z-index:1; }
     .nota-grande { position:relative; border-radius:12px; overflow:hidden; height:560px; cursor:pointer; }
     .hero-nav { position:absolute; top:50%; transform:translateY(-50%); z-index:3; width:36px; height:36px; border-radius:50%; background:rgba(0,0,0,0.45); border:1px solid rgba(255,255,255,0.25); color:#fff; font-size:15px; display:flex; align-items:center; justify-content:center; cursor:pointer; transition:background 0.2s; }
-    .hero-nav:hover { background:rgba(200,0,255,0.7); }
+    .hero-nav:hover { background:rgba(249,246,76,0.7); }
     .hero-nav-prev { left:12px; }
     .hero-nav-next { right:12px; }
     .nota-grande:hover .nota-grande-img { transform:scale(1.03); }
     .nota-grande-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform 0.4s,opacity 0.35s ease; }
     .hero-dots { display:flex; gap:6px; margin-top:12px; }
     .hero-dot { width:6px; height:6px; border-radius:50%; background:rgba(255,255,255,0.35); cursor:pointer; transition:all 0.25s; }
-    .hero-dot.active { background:#c800ff; width:20px; border-radius:3px; }
+    .hero-dot.active { background:#f9f64c; width:20px; border-radius:3px; }
     .nota-grande-overlay { position:absolute; inset:0; background:linear-gradient(to top,rgba(0,0,0,0.93) 0%,rgba(0,0,0,0.45) 50%,rgba(0,0,0,0.05) 100%); }
     .nota-grande-content { position:absolute; bottom:0; left:0; right:0; padding:24px; z-index:2; }
-    .nota-grande-badge { display:inline-flex; align-items:center; gap:5px; font-family:'Bebas Neue',sans-serif; font-size:10px; letter-spacing:2px; color:#c800ff; text-transform:uppercase; margin-bottom:8px; }
-    .nota-grande-dot { width:6px; height:6px; background:#c800ff; border-radius:50%; animation:pulseDot 1.5s infinite; }
+    .nota-grande-badge { display:inline-flex; align-items:center; gap:5px; font-family:'Bebas Neue',sans-serif; font-size:10px; letter-spacing:2px; color:#f9f64c; text-transform:uppercase; margin-bottom:8px; }
+    .nota-grande-dot { width:6px; height:6px; background:#f9f64c; border-radius:50%; animation:pulseDot 1.5s infinite; }
     @keyframes pulseDot { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.4;transform:scale(1.4)} }
     .nota-grande-titulo { font-family:'DM Sans',sans-serif; font-size:1.15rem; font-weight:700; color:#fff; line-height:1.3; margin-bottom:6px; }
     .nota-grande-resumen { font-size:12px; color:rgba(255,255,255,0.7); line-height:1.5; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
     .nota-grilla { display:grid; grid-template-rows:1fr 1fr 1fr; gap:10px; height:560px; }
-    .nota-chica { position:relative; border-radius:10px; overflow:hidden; cursor:pointer; transition:transform 0.2s; min-height:0; border-top:4px solid #c800ff; }
+    .nota-chica { position:relative; border-radius:10px; overflow:hidden; cursor:pointer; transition:transform 0.2s; min-height:0; border-top:4px solid #f9f64c; }
     .nota-chica:hover { transform:scale(1.02); }
     .nota-chica-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
     .nota-chica-overlay { position:absolute; inset:0; background:linear-gradient(to top,rgba(0,0,0,0.88) 0%,rgba(0,0,0,0.4) 55%,rgba(0,0,0,0.05) 100%); }
@@ -82,26 +82,26 @@
     .tabla-panel { height:560px; display:flex; flex-direction:column; background:#ffffff; border:1px solid rgba(255,255,255,0.08); border-radius:12px; overflow:hidden; }
     .tabla-panel .tab-content { flex:1; max-height:none !important; overflow-y:auto; }
     .tabla-panel .tabla-pos thead tr { background:#f3eef8; }
-    .tabla-panel .tabla-pos thead th { color:#3d0066; }
+    .tabla-panel .tabla-pos thead th { color:#2f1280; }
     .tabla-panel .tabla-pos tbody tr { border-bottom:1px solid #f0f0f0; }
     .tabla-panel .tabla-pos tbody tr:hover { background:#f7f2fb; }
     .tabla-panel .tabla-pos tbody td { color:#555; }
     .tabla-panel .tabla-pos tbody td:nth-child(2) { color:#1a001f; }
-    .tabla-panel .tabla-pos td strong { color:#7a00a8; background:rgba(200,0,255,0.12); font-family:'DM Sans',sans-serif; font-weight:700; font-size:14px; }
+    .tabla-panel .tabla-pos td strong { color:#4b22a8; background:rgba(249,246,76,0.12); font-family:'DM Sans',sans-serif; font-weight:700; font-size:14px; }
     .tabla-panel .tabla-fecha { color:#999; }
     .tabla-panel .torneo-header { display:flex; gap:8px; padding:14px 14px 0; }
     .tabla-panel .torneo-btn { flex:1; padding:11px 10px; border-radius:8px; border:none; background:#f3eef8; color:#7a5a91; font-family:'DM Sans',sans-serif; font-weight:700; font-size:13px; letter-spacing:0.2px; cursor:pointer; transition:all 0.2s; }
     .tabla-panel .torneo-btn:hover:not(.active) { background:#e9dff3; }
-    .tabla-panel .torneo-btn.active { background:#3d0066; color:#fff; }
+    .tabla-panel .torneo-btn.active { background:#2f1280; color:#fff; }
     .tabla-panel .sub-header { display:flex; gap:8px; padding:12px 14px; border-bottom:1px solid #eee; }
     .tabla-panel .sub-btn { padding:6px 16px; border-radius:20px; border:1.5px solid #e2d9ec; background:#fff; color:#7a5a91; font-family:'DM Sans',sans-serif; font-weight:700; font-size:12px; letter-spacing:0.3px; cursor:pointer; transition:all 0.2s; }
     .tabla-panel .sub-btn:hover:not(.active) { background:#f7f2fb; }
-    .tabla-panel .sub-btn.active { background:#3d0066; border-color:#3d0066; color:#fff; }
-    .tabla-panel .fx-dia-nombre { color:#3d0066; }
-    .tabla-panel .fx-dia-fecha { background:#f3eef8; color:#3d0066; }
+    .tabla-panel .sub-btn.active { background:#2f1280; border-color:#2f1280; color:#fff; }
+    .tabla-panel .fx-dia-nombre { color:#2f1280; }
+    .tabla-panel .fx-dia-fecha { background:#f3eef8; color:#2f1280; }
     .tabla-panel .fx-card { background:#f9f8fb; border:1px solid #eee; }
     .tabla-panel .fx-card:hover { background:#f3eef8; }
-    .tabla-panel .fx-card-destacada { border-color:#c800ff; background:#f7f2fb; }
+    .tabla-panel .fx-card-destacada { border-color:#f9f64c; background:#f7f2fb; }
     .tabla-panel .fx-card-hora { color:#999 !important; }
     .tabla-panel .fx-card-nombre { color:#333 !important; }
     .tabla-panel .fx-card-vs { color:#1a001f !important; }
@@ -119,17 +119,17 @@
     @media(max-width:768px){ .grid-ultimas .grid-card.featured{ grid-column:span 1; height:200px; } .grid-ultimas{ display:flex; overflow-x:auto; } }
     .grid-carrusel { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; padding-bottom:8px; }
     .grid-carrusel::-webkit-scrollbar { display:none; }
-    .carrusel-card { flex:0 0 230px; width:230px; scroll-snap-align:start; background:#1e0033; border:1px solid rgba(200,0,255,0.15); border-radius:10px; overflow:hidden; cursor:pointer; transition:transform 0.2s,box-shadow 0.2s; }
-    .carrusel-card:hover { transform:translateY(-3px); box-shadow:0 6px 18px rgba(200,0,255,0.15); }
+    .carrusel-card { flex:0 0 230px; width:230px; scroll-snap-align:start; background:#1b0b52; border:1px solid rgba(249,246,76,0.15); border-radius:10px; overflow:hidden; cursor:pointer; transition:transform 0.2s,box-shadow 0.2s; }
+    .carrusel-card:hover { transform:translateY(-3px); box-shadow:0 6px 18px rgba(249,246,76,0.15); }
     .carrusel-card img { width:100%; height:130px; object-fit:cover; display:block; }
     .carrusel-card-body { padding:10px 12px; }
     .carrusel-cat { display:inline-block; font-family:'Bebas Neue',sans-serif; font-size:9px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; padding:2px 7px; border-radius:3px; color:#fff; margin-bottom:6px; }
     .carrusel-titulo { font-size:13px; font-weight:700; color:#fff; line-height:1.35; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; margin:0 0 4px; }
     .carrusel-fecha { font-size:10px; color:rgba(255,255,255,0.35); }
-    .ultimas-dark-titulo { font-family:'Bebas Neue',sans-serif; color:#c800ff; font-size:13px; letter-spacing:3px; text-transform:uppercase; margin-bottom:16px; display:block; }
+    .ultimas-dark-titulo { font-family:'Bebas Neue',sans-serif; color:#f9f64c; font-size:13px; letter-spacing:3px; text-transform:uppercase; margin-bottom:16px; display:block; }
     .home-cat-grid { display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:8px; scrollbar-width:thin; }
     .home-cat-grid::-webkit-scrollbar { height:6px; }
-    .home-cat-grid::-webkit-scrollbar-thumb { background:#c800ff; border-radius:3px; }
+    .home-cat-grid::-webkit-scrollbar-thumb { background:#f9f64c; border-radius:3px; }
     .home-cat-card { position:relative; display:block; text-decoration:none; border-radius:12px; overflow:hidden; cursor:pointer; transition:transform 0.2s; flex:0 0 calc(25% - 12px); scroll-snap-align:start; height:210px; }
     .home-cat-card:hover { transform:translateY(-3px); }
     .home-cat-card img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
@@ -145,7 +145,7 @@
     .grid-card:hover { transform:translateY(-3px); }
     .grid-card.featured { grid-column:span 2; grid-row:span 2; height:452px; }
     @media(max-width:768px){ .grid-card.featured{ grid-column:span 1; height:200px; } }
-    .badge-apertura { background:#3d0066; } .badge-seleccion { background:#005cbf; } .badge-internacional { background:#006644; }
+    .badge-apertura { background:#2f1280; } .badge-seleccion { background:#4b22a8; } .badge-internacional { background:#6a3fd0; }
     @media(max-width:768px){
       .portal-inner { grid-template-columns:1fr !important; padding:12px !important; gap:12px !important; }
       .nota-grande { height:340px !important; }
@@ -209,8 +209,7 @@
       <span class="tick-card tick-campeon"><img src="https://elfemenino.com.ar/wp-content/uploads/2016/05/Boc.png" class="tick-escudo" alt="Boca"><span class="tick-camp-txt">🏆 BOCA CAMPEÓN CLAUSURA 2026</span></span>
       <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/racing-club.png" class="tick-escudo" alt="Racing"><span class="tick-score">1<span class="tick-sep">-</span>2</span><img src="https://elfemenino.com.ar/wp-content/uploads/2022/04/SLFC-104x128.png" class="tick-escudo" alt="San Luis FC"></span>
       <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2022/04/talleres-128x128.png" class="tick-escudo" alt="Talleres"><span class="tick-score">1<span class="tick-sep">-</span>1</span><img src="https://elfemenino.com.ar/wp-content/uploads/2016/05/Boc.png" class="tick-escudo" alt="Boca"></span>
-      <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo_del_C_A_River_Plate.svg_-103x128.png" class="tick-escudo" alt="River"><span class="tick-score">vs</span><img src="https://elfemenino.com.ar/wp-content/uploads/2021/08/Belgrano-128x128.png" class="tick-escudo" alt="Belgrano"></span>
-      <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo-San-Lorenzo-113x128.png" class="tick-escudo" alt="San Lorenzo"><span class="tick-score">vs</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/lanus-128x128.png" class="tick-escudo" alt="Lanús"></span>
+      <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo-San-Lorenzo-113x128.png" class="tick-escudo" alt="San Lorenzo"><span class="tick-score">6<span class="tick-sep">-</span>0</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/lanus-128x128.png" class="tick-escudo" alt="Lanús"></span>
       <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2022/04/SLFC-104x128.png" class="tick-escudo" alt="San Luis FC"><span class="tick-score">1<span class="tick-sep">-</span>2</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo-San-Lorenzo-113x128.png" class="tick-escudo" alt="San Lorenzo"></span>
       <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2016/05/Boc.png" class="tick-escudo" alt="Boca"><span class="tick-score">2<span class="tick-sep">-</span>0</span><img src="https://elfemenino.com.ar/wp-content/uploads/2018/09/ferro-105x128.png" class="tick-escudo" alt="Ferro"></span>
       <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/CLUB-SAT-PNG-128x128.png" class="tick-escudo" alt="SAT"><span class="tick-score">3<span class="tick-sep">-</span>2</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo_del_C_A_River_Plate.svg_-103x128.png" class="tick-escudo" alt="River"></span>
@@ -222,8 +221,7 @@
       <span class="tick-card tick-campeon"><img src="https://elfemenino.com.ar/wp-content/uploads/2016/05/Boc.png" class="tick-escudo" alt="Boca"><span class="tick-camp-txt">🏆 BOCA CAMPEÓN CLAUSURA 2026</span></span>
       <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/racing-club.png" class="tick-escudo" alt="Racing"><span class="tick-score">1<span class="tick-sep">-</span>2</span><img src="https://elfemenino.com.ar/wp-content/uploads/2022/04/SLFC-104x128.png" class="tick-escudo" alt="San Luis FC"></span>
       <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2022/04/talleres-128x128.png" class="tick-escudo" alt="Talleres"><span class="tick-score">1<span class="tick-sep">-</span>1</span><img src="https://elfemenino.com.ar/wp-content/uploads/2016/05/Boc.png" class="tick-escudo" alt="Boca"></span>
-      <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo_del_C_A_River_Plate.svg_-103x128.png" class="tick-escudo" alt="River"><span class="tick-score">vs</span><img src="https://elfemenino.com.ar/wp-content/uploads/2021/08/Belgrano-128x128.png" class="tick-escudo" alt="Belgrano"></span>
-      <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo-San-Lorenzo-113x128.png" class="tick-escudo" alt="San Lorenzo"><span class="tick-score">vs</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/lanus-128x128.png" class="tick-escudo" alt="Lanús"></span>
+      <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo-San-Lorenzo-113x128.png" class="tick-escudo" alt="San Lorenzo"><span class="tick-score">6<span class="tick-sep">-</span>0</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/lanus-128x128.png" class="tick-escudo" alt="Lanús"></span>
       <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2022/04/SLFC-104x128.png" class="tick-escudo" alt="San Luis FC"><span class="tick-score">1<span class="tick-sep">-</span>2</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo-San-Lorenzo-113x128.png" class="tick-escudo" alt="San Lorenzo"></span>
       <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2016/05/Boc.png" class="tick-escudo" alt="Boca"><span class="tick-score">2<span class="tick-sep">-</span>0</span><img src="https://elfemenino.com.ar/wp-content/uploads/2018/09/ferro-105x128.png" class="tick-escudo" alt="Ferro"></span>
       <span class="tick-card"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/CLUB-SAT-PNG-128x128.png" class="tick-escudo" alt="SAT"><span class="tick-score">3<span class="tick-sep">-</span>2</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo_del_C_A_River_Plate.svg_-103x128.png" class="tick-escudo" alt="River"></span>
@@ -237,45 +235,45 @@
 </div>
 <!-- TIRA LIBERTADORES (resultados + cruces por definirse) -->
 <style>
-.lib-strip{background:linear-gradient(180deg,#f3d77a 0%,#c9a227 55%,#a8741a 100%);border-top:3px solid #0b1f3f;border-bottom:3px solid #0b1f3f;padding:10px 0 12px;overflow:hidden}
-.lib-strip-head{max-width:1280px;margin:0 auto 8px;padding:0 24px;display:flex;align-items:center;gap:10px;color:#0b1f3f;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
-.lib-strip-head a{margin-left:auto;color:#0b1f3f;text-decoration:none;font-size:12px;letter-spacing:.04em}
+.lib-strip{background:linear-gradient(180deg,#fffb94 0%,#f9f64c 55%,#d9d52a 100%);border-top:3px solid #1d0a55;border-bottom:3px solid #1d0a55;padding:10px 0 12px;overflow:hidden}
+.lib-strip-head{max-width:1280px;margin:0 auto 8px;padding:0 24px;display:flex;align-items:center;gap:10px;color:#1d0a55;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.lib-strip-head a{margin-left:auto;color:#1d0a55;text-decoration:none;font-size:12px;letter-spacing:.04em}
 .lib-strip-scroll{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-ms-overflow-style:none;cursor:grab;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch}
 .lib-strip-scroll::-webkit-scrollbar{display:none}
 .lib-strip-scroll.drag{cursor:grabbing;user-select:none}
 .lib-strip-track{display:flex;align-items:stretch;gap:12px;width:max-content;padding:0 6px}
-.lib-card{flex:0 0 auto;width:210px;background:#fff;border-radius:10px;padding:8px 10px 10px;text-align:center;border-bottom:3px solid #c9a227;color:#0b1f3f}
-.lib-card .lc-top{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#a8741a;margin-bottom:6px}
+.lib-card{flex:0 0 auto;width:210px;background:#fff;border-radius:10px;padding:8px 10px 10px;text-align:center;border-bottom:3px solid #f9f64c;color:#1d0a55}
+.lib-card .lc-top{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#d9d52a;margin-bottom:6px}
 .lib-card .lc-row{display:flex;align-items:center;justify-content:space-between;gap:6px}
 .lib-card .lc-eq{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0}
 .lib-card .lc-eq b{font-size:10px;line-height:1.1;font-weight:700;max-width:70px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .lib-card .lc-sc{font-size:22px;font-weight:900;white-space:nowrap}
 .lib-card .lc-esc{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:11px;font-weight:800;border:1px solid #e3e3e3}
 .lib-card .lc-esc img{width:34px;height:34px;object-fit:contain}
-.lib-card.lc-def{background:#0f0f14;color:#fff;border-bottom-color:#e8c552;width:220px}
-.lib-card.lc-def .lc-top{color:#e8c552;font-size:12px}
+.lib-card.lc-def{background:#0f0f14;color:#fff;border-bottom-color:#f9f64c;width:220px}
+.lib-card.lc-def .lc-top{color:#f9f64c;font-size:12px}
 .lib-card.lc-def .lc-esc{background:#000;border:2px solid #333}
-.lib-card.lc-def .lc-sc{font-size:13px;color:#e8c552;letter-spacing:.02em}
+.lib-card.lc-def .lc-sc{font-size:13px;color:#f9f64c;letter-spacing:.02em}
 .lib-card.lc-def .lc-eq b{color:#888}
 @media(max-width:600px){.lib-card{width:180px}.lib-card.lc-def{width:190px}}
 </style>
 <!-- Franja de resultados en movimiento y cuadro de posiciones de Libertadores ocultos del inicio. Para volver a mostrarlos, borrar esta línea <style>. La sección "Libertadores Femenina" más abajo se mantiene. -->
 <style>#libStrip,#libPanel,#pjStrip{display:none !important}</style>
 <style>
-.pj-strip{background:linear-gradient(180deg,#2a0044 0%,#12001f 100%);border-top:3px solid #c800ff;border-bottom:3px solid #c800ff;padding:10px 0 12px;overflow:hidden}
+.pj-strip{background:linear-gradient(180deg,#2a0044 0%,#12001f 100%);border-top:3px solid #f9f64c;border-bottom:3px solid #f9f64c;padding:10px 0 12px;overflow:hidden}
 .pj-head{max-width:1280px;margin:0 auto 8px;padding:0 24px;display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
-.pj-head .pj-tag{background:#c800ff;color:#fff;padding:3px 10px;border-radius:4px;font-size:12px}
-.pj-head a{margin-left:auto;color:#e8c552;text-decoration:none;font-size:12px;letter-spacing:.04em}
+.pj-head .pj-tag{background:#f9f64c;color:#fff;padding:3px 10px;border-radius:4px;font-size:12px}
+.pj-head a{margin-left:auto;color:#f9f64c;text-decoration:none;font-size:12px;letter-spacing:.04em}
 .pj-scroll{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;cursor:grab;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch}
 .pj-scroll::-webkit-scrollbar{display:none}
 .pj-scroll.drag{cursor:grabbing;user-select:none}
 .pj-track{display:flex;align-items:stretch;gap:12px;width:max-content;padding:0 6px}
-.pj-card{flex:0 0 auto;width:230px;background:#fff;border-radius:10px;padding:8px 10px 10px;text-align:center;border-bottom:3px solid #c800ff;color:#1a0030}
+.pj-card{flex:0 0 auto;width:230px;background:#fff;border-radius:10px;padding:8px 10px 10px;text-align:center;border-bottom:3px solid #f9f64c;color:#1a0030}
 .pj-card .pj-top{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#9a00c7;margin-bottom:6px}
 .pj-card .pj-row{display:flex;align-items:center;justify-content:space-between;gap:6px}
 .pj-card .pj-eq{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:800;line-height:1.1;min-width:0}
 .pj-card .pj-esc{width:26px;height:26px;object-fit:contain}
-.pj-card .pj-vs{font-size:11px;font-weight:900;color:#c800ff}
+.pj-card .pj-vs{font-size:11px;font-weight:900;color:#f9f64c}
 .pj-card .pj-sede{margin-top:6px;font-size:10px;color:#666;line-height:1.2}
 @media(max-width:600px){.pj-card{width:200px}}
 </style>
@@ -381,6 +379,46 @@
 <section class="portal-hero">
   <div class="portal-inner">
     <div class="top3" id="top3"></div>
+    <!-- MINI TABLA: 3 primeras de cada torneo (datos en tablas-data.js). La tabla completa vive en tabla-posiciones.html -->
+    <style>
+      .tabla-panel{display:none!important}
+      .mini-tabla{order:4;background:#160742;border:1px solid #3a1a8a;border-radius:14px;padding:16px 16px 18px}
+      .mt-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+      .mt-head h2{font-family:'Barlow Condensed','Bebas Neue',sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;color:#fff;font-size:26px;line-height:1;margin:0}
+      .mt-bloque{margin-bottom:12px}
+      .mt-tit{display:flex;align-items:center;gap:8px;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#f9f64c;margin-bottom:5px}
+      .mt-tit i{flex:1;height:1px;background:rgba(201,184,245,.25)}
+      .mt-fila{display:flex;align-items:center;gap:10px;padding:7px 8px;border-radius:8px;font-family:'DM Sans',sans-serif}
+      .mt-fila:nth-child(odd){background:rgba(255,255,255,.04)}
+      .mt-fila.primero{background:rgba(249,246,76,.14)}
+      .mt-pos{width:16px;font-weight:800;color:#f9f64c;font-size:13px;text-align:center}
+      .mt-fila img{width:22px;height:22px;object-fit:contain;flex-shrink:0}
+      .mt-eq{flex:1;color:#fff;font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+      .mt-tag{font-size:9px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;background:#f9f64c;color:#1b0852;padding:2px 7px;border-radius:4px;margin-left:6px;vertical-align:1px}
+      .mt-pts{font-weight:800;color:#fff;font-size:15px;min-width:28px;text-align:right}
+      .mt-pts small{font-size:10px;font-weight:600;color:#c9b8f5;margin-left:2px}
+      .mt-btn{display:block;text-align:center;background:#f9f64c;color:#1b0852;font-family:'DM Sans',sans-serif;font-weight:800;font-size:14px;padding:12px;border-radius:10px;margin-top:14px;text-decoration:none;transition:background .2s,transform .2s}
+      .mt-btn:hover{background:#fffb94;transform:translateY(-1px)}
+    </style>
+    <div class="mini-tabla" id="miniTabla">
+      <div class="mt-head"><h2>Posiciones</h2></div>
+      <div id="miniTablaBody"></div>
+      <a class="mt-btn" href="tabla-posiciones.html" target="_blank" rel="noopener">Ver tabla completa →</a>
+    </div>
+    <script src="tablas-data.js"></script>
+    <script>
+    (function(){
+      var out=document.getElementById('miniTablaBody');if(!out||typeof TABLAS==='undefined')return;
+      ['clausura','apertura','anual'].forEach(function(k){
+        var t=TABLAS[k];
+        var html='<div class="mt-bloque"><div class="mt-tit">'+t.titulo+'<i></i></div>';
+        t.filas.slice(0,3).forEach(function(f,i){
+          html+='<div class="mt-fila'+(i===0?' primero':'')+'"><span class="mt-pos">'+(i+1)+'</span><img src="'+ESCUDOS[f[0]]+'" alt=""/><span class="mt-eq">'+f[0]+(i===0?'<span class="mt-tag">'+(k==='anual'?'Líder':'Campeonas')+'</span>':'')+'</span><span class="mt-pts">'+f[3]+'<small>pts</small></span></div>';
+        });
+        out.insertAdjacentHTML('beforeend',html+'</div>');
+      });
+    })();
+    </script>
     <div class="tabla-panel">
       <div class="torneo-header">
         <button class="torneo-btn active" onclick="showTorneo('clausura',this)">Clausura</button>
@@ -464,7 +502,7 @@
       </div>
       <div class="tab-content" id="tab-fixture-clausura" style="display:none;">
         <div class="fixture-nuevo">
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:2px 4px 8px;">Partidos postergados</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:2px 4px 8px;">Partidos postergados</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Lunes</span><span class="fx-dia-fecha">23/11</span></div>
             <div class="fx-partidos">
@@ -477,7 +515,7 @@
               <div class="fx-card"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final · Fecha 7</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2018/09/ferro-105x128.png" class="fx-escudo" alt="Ferro"><span class="fx-card-nombre" style="color:rgba(255,255,255,0.5);">Ferro</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">2 — 3</span><span class="fx-card-nombre">River</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo_del_C_A_River_Plate.svg_-103x128.png" class="fx-escudo" alt="River"></div></div>
             </div>
           </div>
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:14px 4px 8px;">Resultados — Fecha 14</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:14px 4px 8px;">Resultados — Fecha 14</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Domingo</span><span class="fx-dia-fecha">15/11</span></div>
             <div class="fx-partidos">
@@ -501,7 +539,7 @@
               <div class="fx-card"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Independiente-123x128.png" class="fx-escudo" alt="Independiente"><span class="fx-card-nombre" style="color:rgba(255,255,255,0.5);">Independiente</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">1 — 2</span><span class="fx-card-nombre">Newell's</span><img src="https://elfemenino.com.ar/wp-content/uploads/2021/08/Newells-104x128.png" class="fx-escudo" alt="Newell's"></div></div>
             </div>
           </div>
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 13</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 13</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Miércoles</span><span class="fx-dia-fecha">11/11</span></div>
             <div class="fx-partidos">
@@ -525,7 +563,7 @@
               <div class="fx-card"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/racing-club.png" class="fx-escudo" alt="Racing"><span class="fx-card-nombre">Racing</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">5 — 1</span><span class="fx-card-nombre" style="color:rgba(255,255,255,0.5);">Independiente</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Independiente-123x128.png" class="fx-escudo" alt="Independiente"></div></div>
             </div>
           </div>
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 12</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 12</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Jueves</span><span class="fx-dia-fecha">5/11</span></div>
             <div class="fx-partidos">
@@ -549,7 +587,7 @@
               <div class="fx-card fx-card-destacada"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/lanus-128x128.png" class="fx-escudo" alt="Lanús"><span class="fx-card-nombre">Lanús</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">1 — 1</span><span class="fx-card-nombre">Boca</span><img src="https://elfemenino.com.ar/wp-content/uploads/2016/05/Boc.png" class="fx-escudo" alt="Boca"></div><span class="fx-card-estadio">Predio Valentín Alsina</span></div>
             </div>
           </div>
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 11</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 11</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Viernes</span><span class="fx-dia-fecha">2/10</span></div>
             <div class="fx-partidos">
@@ -573,7 +611,7 @@
               <div class="fx-card"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2018/09/CGELP-83x128.png" class="fx-escudo" alt="Gimnasia"><span class="fx-card-nombre">Gimnasia</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">1 — 0</span><span class="fx-card-nombre" style="color:rgba(255,255,255,0.5);">Banfield</span><img src="https://elfemenino.com.ar/wp-content/uploads/2018/08/Banfield_2022-128x128.png" class="fx-escudo" alt="Banfield"></div></div>
             </div>
           </div>
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 9</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 9</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Viernes</span><span class="fx-dia-fecha">18/9</span></div>
             <div class="fx-partidos">
@@ -591,7 +629,7 @@
               <div class="fx-card"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/lanus-128x128.png" class="fx-escudo" alt="Lanús"><span class="fx-card-nombre">Lanús</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">0 — 0</span><span class="fx-card-nombre">Unión</span><img src="https://elfemenino.com.ar/wp-content/uploads/2023/02/Union_de_Santa_Fe-111x128.png" class="fx-escudo" alt="Unión"></div><span class="fx-card-estadio">Predio Valentín Alsina -Lanús-</span></div>
             </div>
           </div>
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 8</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 8</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Viernes</span><span class="fx-dia-fecha">11/9</span></div>
             <div class="fx-partidos">
@@ -614,7 +652,7 @@
               <div class="fx-card"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/CLUB-SAT-PNG-128x128.png" class="fx-escudo" alt="SAT"><span class="fx-card-nombre">SAT</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">0 — 0</span><span class="fx-card-nombre">Newell's</span><img src="https://elfemenino.com.ar/wp-content/uploads/2021/08/Newells-104x128.png" class="fx-escudo" alt="Newell's"></div><span class="fx-card-estadio">Country Moreno SAT</span></div>
             </div>
           </div>
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 7</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 7</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Viernes</span><span class="fx-dia-fecha">4/9</span></div>
             <div class="fx-partidos">
@@ -637,7 +675,7 @@
               <div class="fx-card"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2023/02/Union_de_Santa_Fe-111x128.png" class="fx-escudo" alt="Unión"><span class="fx-card-nombre" style="color:rgba(255,255,255,0.5);">Unión de Santa Fe</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">1 — 3</span><span class="fx-card-nombre">SAT</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/CLUB-SAT-PNG-128x128.png" class="fx-escudo" alt="SAT"></div></div>
             </div>
           </div>
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 6 (River-Boca sigue aplazado)</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 6 (River-Boca sigue aplazado)</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Sábado</span><span class="fx-dia-fecha">29/8</span></div>
             <div class="fx-partidos">
@@ -666,7 +704,7 @@
               <div class="fx-card"><span class="fx-card-hora" style="color:#c00;font-size:10px;font-weight:700;">Aplazado</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo_del_C_A_River_Plate.svg_-103x128.png" class="fx-escudo" alt="River"><span class="fx-card-nombre">River</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">—</span><span class="fx-card-nombre">Boca</span><img src="https://elfemenino.com.ar/wp-content/uploads/2016/05/Boc.png" class="fx-escudo" alt="Boca"></div></div>
             </div>
           </div>
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 5</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 5</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Sábado</span><span class="fx-dia-fecha">22/8</span></div>
             <div class="fx-partidos">
@@ -682,10 +720,10 @@
               <div class="fx-card"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2018/09/ferro-105x128.png" class="fx-escudo" alt="Ferro"><span class="fx-card-nombre">Ferro</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">2 — 0</span><span class="fx-card-nombre" style="color:rgba(255,255,255,0.5);">Gimnasia</span><img src="https://elfemenino.com.ar/wp-content/uploads/2018/09/CGELP-83x128.png" class="fx-escudo" alt="Gimnasia"></div></div>
               <div class="fx-card"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo-San-Lorenzo-113x128.png" class="fx-escudo" alt="San Lorenzo"><span class="fx-card-nombre">San Lorenzo</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">1 — 0</span><span class="fx-card-nombre" style="color:rgba(255,255,255,0.5);">Racing</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/racing-club.png" class="fx-escudo" alt="Racing"></div></div>
               <div class="fx-card"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Independiente-123x128.png" class="fx-escudo" alt="Independiente"><span class="fx-card-nombre" style="color:rgba(255,255,255,0.5);">Independiente</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">0 — 2</span><span class="fx-card-nombre">SAT</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/CLUB-SAT-PNG-128x128.png" class="fx-escudo" alt="SAT"></div></div>
-              <div class="fx-card"><span class="fx-card-hora" style="color:#c800ff;font-size:10px;">Mié 23/9 · 15:00</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/lanus-128x128.png" class="fx-escudo" alt="Lanús"><span class="fx-card-nombre">Lanús</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">vs</span><span class="fx-card-nombre">River</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo_del_C_A_River_Plate.svg_-103x128.png" class="fx-escudo" alt="River"></div></div>
+              <div class="fx-card"><span class="fx-card-hora" style="color:#f9f64c;font-size:10px;">Mié 23/9 · 15:00</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/lanus-128x128.png" class="fx-escudo" alt="Lanús"><span class="fx-card-nombre">Lanús</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">vs</span><span class="fx-card-nombre">River</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo_del_C_A_River_Plate.svg_-103x128.png" class="fx-escudo" alt="River"></div></div>
             </div>
           </div>
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 4</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 4</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Viernes</span><span class="fx-dia-fecha">14/8</span></div>
             <div class="fx-partidos">
@@ -709,7 +747,7 @@
               <div class="fx-card"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/CLUB-SAT-PNG-128x128.png" class="fx-escudo" alt="SAT"><span class="fx-card-nombre">SAT</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">0 — 0</span><span class="fx-card-nombre">San Lorenzo</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo-San-Lorenzo-113x128.png" class="fx-escudo" alt="San Lorenzo"></div></div>
             </div>
           </div>
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 3</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 3</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Sábado</span><span class="fx-dia-fecha">8/8</span></div>
             <div class="fx-partidos">
@@ -738,7 +776,7 @@
               <div class="fx-card"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Club_huracan_logo-79x128.png" class="fx-escudo" alt="Huracán"><span class="fx-card-nombre">Huracán</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">1 — 0</span><span class="fx-card-nombre" style="color:rgba(255,255,255,0.5);">SAT</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/CLUB-SAT-PNG-128x128.png" class="fx-escudo" alt="SAT"></div><span class="fx-card-estadio">La Quemita</span></div>
             </div>
           </div>
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 1</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 1</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Sábado</span><span class="fx-dia-fecha">25/7</span></div>
             <div class="fx-partidos">
@@ -766,7 +804,7 @@
               <div class="fx-card"><span class="fx-card-hora" style="color:#aaa;font-size:10px;">Final</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Club_huracan_logo-79x128.png" class="fx-escudo" alt="Huracán"><span class="fx-card-nombre">Huracán</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">1 — 0</span><span class="fx-card-nombre" style="color:rgba(255,255,255,0.5);">River</span><img src="https://elfemenino.com.ar/wp-content/uploads/2017/08/Escudo_del_C_A_River_Plate.svg_-103x128.png" class="fx-escudo" alt="River"></div></div>
             </div>
           </div>
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 2</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:16px 4px 8px;">Resultados — Fecha 2</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Domingo</span><span class="fx-dia-fecha">2/8</span></div>
             <div class="fx-partidos">
@@ -789,11 +827,11 @@
       </div>
       <div class="tab-content" id="tab-programacion-clausura" style="display:none;">
         <div class="fixture-nuevo">
-          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#c800ff;text-transform:uppercase;margin:2px 4px 8px;">Programación — Fecha 15 (última del torneo)</p>
+          <p style="font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase;margin:2px 4px 8px;">Programación — Fecha 15 (última del torneo)</p>
           <div class="fx-dia-bloque">
             <div class="fx-dia-tag"><span class="fx-dia-nombre">Última fecha</span><span class="fx-dia-fecha">A confirmar</span></div>
             <div class="fx-partidos">
-              <div class="fx-card fx-card-destacada"><span class="fx-card-hora" style="color:#c800ff;font-size:10px;">Define el título</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2022/04/talleres-128x128.png" class="fx-escudo" alt="Talleres"><span class="fx-card-nombre">Talleres</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">vs</span><span class="fx-card-nombre">Boca</span><img src="https://elfemenino.com.ar/wp-content/uploads/2016/05/Boc.png" class="fx-escudo" alt="Boca"></div><span class="fx-card-estadio">La Boutique</span></div>
+              <div class="fx-card fx-card-destacada"><span class="fx-card-hora" style="color:#f9f64c;font-size:10px;">Define el título</span><div class="fx-card-equipos"><img src="https://elfemenino.com.ar/wp-content/uploads/2022/04/talleres-128x128.png" class="fx-escudo" alt="Talleres"><span class="fx-card-nombre">Talleres</span><span class="fx-card-vs" style="color:#fff;font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:1px;">vs</span><span class="fx-card-nombre">Boca</span><img src="https://elfemenino.com.ar/wp-content/uploads/2016/05/Boc.png" class="fx-escudo" alt="Boca"></div><span class="fx-card-estadio">La Boutique</span></div>
             </div>
           </div>
           <p style="font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:1px;color:rgba(255,255,255,0.5);margin:12px 4px 0;">Horarios del resto de la Fecha 15 a confirmar por la AFA.</p>
@@ -832,8 +870,8 @@
     <!-- LATERAL: campeona de América + más noticias -->
     <aside class="side-extra" id="sideExtra">
       <div class="se-video">
-        <p class="se-head">Mirá el nuevo vlog: triunfo histórico de Argentina ante Alemania</p>
-        <div class="se-frame"><iframe src="https://www.youtube.com/embed/uXsFiXg02Xc" title="Triunfo histórico de Argentina ante Alemania" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+        <p class="se-head">Mirá el nuevo vlog: así se vivió el amistoso de Argentina contra Uruguay</p>
+        <div class="se-frame"><iframe src="https://www.youtube.com/embed/AG3RcjZjWAw" title="Argentina camino al Mundial: así se vivió el amistoso contra Uruguay" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
       </div>
       <div class="se-video">
         <p class="se-head">Mundial Brasil 2027: fecha de sorteo y entradas a la venta</p>
@@ -844,18 +882,18 @@
 </section>
 <style>
 .side-extra{display:flex;flex-direction:column;gap:12px;order:5;min-width:0}
-.se-campeon{position:relative;display:block;height:250px;border-radius:12px;overflow:hidden;text-decoration:none;background:#0b1f3f;border:2px solid #c9a227}
+.se-campeon{position:relative;display:block;height:250px;border-radius:12px;overflow:hidden;text-decoration:none;background:#1d0a55;border:2px solid #f9f64c}
 .se-campeon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .se-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(5,15,40,.95) 0%,rgba(5,15,40,.35) 60%,rgba(5,15,40,0) 100%)}
 .se-body{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;display:block}
-.se-tag{display:inline-block;font-family:'DM Sans',sans-serif;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:#e8c552;color:#0b1f3f;padding:2px 8px;border-radius:3px;margin-bottom:6px}
-.se-score{display:block;font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px;color:#e8c552;margin-bottom:2px}
+.se-tag{display:inline-block;font-family:'DM Sans',sans-serif;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:#f9f64c;color:#1d0a55;padding:2px 8px;border-radius:3px;margin-bottom:6px}
+.se-score{display:block;font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px;color:#f9f64c;margin-bottom:2px}
 .se-t{display:block;font-family:'DM Sans',sans-serif;font-size:1.05rem;font-weight:700;color:#fff;line-height:1.25}
 .se-video{background:#fff;border-radius:12px;padding:12px 14px}
 .se-frame{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#000}
 .se-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .se-lista{background:#fff;border-radius:12px;padding:12px 14px;border:1px solid rgba(255,255,255,.08)}
-.se-head{margin:0 0 6px;font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:1.5px;color:#3d0066}
+.se-head{margin:0 0 6px;font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:1.5px;color:#2f1280}
 .se-item{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid #eee;text-decoration:none;cursor:pointer}
 .se-item:first-child{border-top:none}
 .se-item img{width:72px;height:54px;object-fit:cover;border-radius:6px;flex-shrink:0}
@@ -892,7 +930,7 @@ document.addEventListener('DOMContentLoaded',function(){
 </script>
 <style>
 .top3{grid-column:1/-1;order:1;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.top3-card{position:relative;height:300px;border-radius:12px;overflow:hidden;cursor:pointer;background:#1a0035}
+.top3-card{position:relative;height:300px;border-radius:12px;overflow:hidden;cursor:pointer;background:#1d0a55}
 .top3-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
 .top3-card:hover img{transform:scale(1.04)}
 .top3-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.93) 0%,rgba(0,0,0,.4) 55%,rgba(0,0,0,.05) 100%)}
@@ -900,21 +938,21 @@ document.addEventListener('DOMContentLoaded',function(){
 .top3-cat{display:inline-block;font-family:'DM Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:2px 8px;border-radius:3px;color:#fff;margin-bottom:8px}
 .top3-t{font-family:'DM Sans',sans-serif;font-size:1.05rem;font-weight:700;color:#fff;line-height:1.3;margin:0 0 4px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .top3-f{font-size:11px;color:rgba(255,255,255,.65)}
-.lib-panel{order:3;height:auto;display:flex;flex-direction:column;background:linear-gradient(180deg,#0b1f3f 0%,#071530 100%);border:2px solid #c9a227;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px rgba(232,197,82,.25),0 8px 28px rgba(201,162,39,.28)}
+.lib-panel{order:3;height:auto;display:flex;flex-direction:column;background:linear-gradient(180deg,#1d0a55 0%,#12053a 100%);border:2px solid #f9f64c;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px rgba(232,197,82,.25),0 8px 28px rgba(201,162,39,.28)}
 .tabla-panel{order:4}
-.lib-panel-head{display:block;text-decoration:none;text-align:center;padding:16px 12px 12px;background:linear-gradient(180deg,#f3d77a 0%,#c9a227 55%,#a8741a 100%);color:#0b1f3f}
-.lib-panel-head .lph-t{display:block;font-family:'Bebas Neue',sans-serif;font-size:34px;line-height:.95;letter-spacing:2px;color:#0b1f3f;text-shadow:0 1px 0 rgba(255,255,255,.35)}
+.lib-panel-head{display:block;text-decoration:none;text-align:center;padding:16px 12px 12px;background:linear-gradient(180deg,#fffb94 0%,#f9f64c 55%,#d9d52a 100%);color:#1d0a55}
+.lib-panel-head .lph-t{display:block;font-family:'Bebas Neue',sans-serif;font-size:34px;line-height:.95;letter-spacing:2px;color:#1d0a55;text-shadow:0 1px 0 rgba(255,255,255,.35)}
 .lib-panel-head .lph-s{display:block;margin-top:6px;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#3b2a05}
 .lib-panel-body{flex:1;overflow:visible;padding:10px;display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}
 .lib-nota{grid-column:1/-1}
 .tabla-panel{height:auto!important}
 .tabla-panel .tab-content{overflow:visible!important;max-height:none!important}
 #tab-tabla-clausura tbody tr:nth-child(n+11){display:none}
-.lib-gc{flex:0 0 auto;background:#fff;border-radius:10px;overflow:hidden;border-left:5px solid #c9a227}
-.lib-g-t{display:flex;align-items:center;gap:8px;background:linear-gradient(90deg,#0b1f3f,#17356b);padding:5px 10px;font-family:'DM Sans',sans-serif;font-size:10px;font-weight:800;letter-spacing:.14em;color:#e8c552}
-.lib-g-t b{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#e8c552;color:#0b1f3f;font-family:'Bebas Neue',sans-serif;font-size:17px;letter-spacing:0;line-height:1}
-.lib-tb{width:100%;border-collapse:collapse;font-size:12px;color:#0b1f3f}
-.lib-tb th{font-size:9px;letter-spacing:.6px;text-transform:uppercase;color:#a8741a;font-weight:700;text-align:center;padding:4px 1px;background:#fbf6e6}
+.lib-gc{flex:0 0 auto;background:#fff;border-radius:10px;overflow:hidden;border-left:5px solid #f9f64c}
+.lib-g-t{display:flex;align-items:center;gap:8px;background:linear-gradient(90deg,#1d0a55,#2f1280);padding:5px 10px;font-family:'DM Sans',sans-serif;font-size:10px;font-weight:800;letter-spacing:.14em;color:#f9f64c}
+.lib-g-t b{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#f9f64c;color:#1d0a55;font-family:'Bebas Neue',sans-serif;font-size:17px;letter-spacing:0;line-height:1}
+.lib-tb{width:100%;border-collapse:collapse;font-size:12px;color:#1d0a55}
+.lib-tb th{font-size:9px;letter-spacing:.6px;text-transform:uppercase;color:#d9d52a;font-weight:700;text-align:center;padding:4px 1px;background:#f1ecfd}
 .lib-tb th:nth-child(2){text-align:left}
 .lib-tb td{padding:5px 1px;border-bottom:1px solid #f1ecd8;text-align:center}
 .lib-tb tr:last-child td{border-bottom:none}
@@ -923,12 +961,12 @@ document.addEventListener('DOMContentLoaded',function(){
 .lib-tb .ln span.lm{width:20px;height:20px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:8px;font-weight:800;flex-shrink:0;overflow:hidden}
 .lib-tb .ln span.lm img{width:100%;height:100%;object-fit:contain;background:#fff;padding:1px;box-sizing:border-box}
 .lib-tb .ln span.lt{overflow:hidden;text-overflow:ellipsis}
-.lib-tb tr.top2 .lp{color:#a8741a}
+.lib-tb tr.top2 .lp{color:#d9d52a}
 .lib-tb tr.clasif{background:rgba(0,156,59,.08)}
 .lib-tb tr.clasif .lp{color:#0a7a2f}
 .lib-tb tr.elim{opacity:.5}
 .lib-tb tr.arg{background:linear-gradient(90deg,rgba(116,172,223,.25),transparent)}
-.lib-nota{display:flex;gap:12px;justify-content:center;font-size:10px;color:#e8c552;font-weight:700;letter-spacing:.04em}
+.lib-nota{display:flex;gap:12px;justify-content:center;font-size:10px;color:#f9f64c;font-weight:700;letter-spacing:.04em}
 .lib-nota i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;vertical-align:-1px}
 .portal-inner{grid-template-columns:1fr 1fr!important;align-items:start}
 @media(max-width:900px){.portal-inner{grid-template-columns:1fr!important}.top3{grid-template-columns:1fr}.top3-card{height:220px}.lib-panel-body{grid-template-columns:1fr}}
@@ -952,14 +990,14 @@ document.addEventListener('DOMContentLoaded',function(){
 })();
 </script>
 <!-- ÚLTIMAS NOTICIAS -->
-<section id="noticias" style="background:#1a0035;padding:8px 24px 48px;border-bottom:1px solid #3d0066;">
+<section id="noticias" style="background:#1d0a55;padding:8px 24px 48px;border-bottom:1px solid #2f1280;">
   <div style="max-width:1280px;margin:0 auto;">
     <span class="ultimas-dark-titulo">Últimas 10 noticias · desplazate para ver más →</span>
     <div class="grid-carrusel" id="carruselUltimas"></div>
   </div>
 </section>
 <!-- VLOGS EN CANCHAS -->
-<section id="vlogs" style="background:#12002a;padding:32px 24px 44px;border-bottom:1px solid #3d0066;">
+<section id="vlogs" style="background:#12053a;padding:32px 24px 44px;border-bottom:1px solid #2f1280;">
   <style>
     .vlogs-wrap{position:relative;max-width:1000px;margin:0 auto}
     .vlogs-grid{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none}
@@ -967,9 +1005,9 @@ document.addEventListener('DOMContentLoaded',function(){
     .vlogs-grid .vlog-card{flex:0 0 calc((100% - 32px)/3);scroll-snap-align:start}
     .vlogs-grid .vlog-tit{font-size:12.5px;padding:9px 11px}
     .vlogs-nav{position:absolute;top:calc(9.4% - 20px);width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.65);color:#fff;font-size:22px;cursor:pointer;z-index:2;line-height:1}
-    .vlogs-nav:hover{background:#c800ff}
+    .vlogs-nav:hover{background:#f9f64c;color:#1b0852}
     .vlogs-prev{left:-14px}.vlogs-next{right:-14px}
-    .vlog-card{background:#1e0033;border:1px solid rgba(200,0,255,0.15);border-radius:10px;overflow:hidden}
+    .vlog-card{background:#1b0b52;border:1px solid rgba(249,246,76,0.15);border-radius:10px;overflow:hidden}
     .vlog-frame{position:relative;padding-top:56.25%;background:#000}
     .vlog-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
     .vlog-tit{margin:0;padding:12px 14px;font-size:14px;font-weight:700;color:#fff;line-height:1.35}
@@ -983,6 +1021,10 @@ document.addEventListener('DOMContentLoaded',function(){
     <button class="vlogs-nav vlogs-prev" aria-label="Anterior" onclick="document.getElementById('vlogsTrack').scrollBy({left:-document.getElementById('vlogsTrack').clientWidth})">&#8249;</button>
     <button class="vlogs-nav vlogs-next" aria-label="Siguiente" onclick="document.getElementById('vlogsTrack').scrollBy({left:document.getElementById('vlogsTrack').clientWidth})">&#8250;</button>
     <div class="vlogs-grid" id="vlogsTrack">
+      <div class="vlog-card">
+        <div class="vlog-frame"><iframe src="https://www.youtube.com/embed/AG3RcjZjWAw" title="Argentina camino al Mundial: así se vivió el amistoso contra Uruguay" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
+        <p class="vlog-tit">Argentina camino al Mundial: así se vivió el amistoso contra Uruguay</p>
+      </div>
       <div class="vlog-card">
         <div class="vlog-frame"><iframe src="https://www.youtube.com/embed/uXsFiXg02Xc" title="Triunfo histórico de Argentina ante Alemania" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
         <p class="vlog-tit">Triunfo histórico de Argentina ante Alemania</p>
@@ -1058,7 +1100,7 @@ document.addEventListener('DOMContentLoaded',function(){
 <section style="background:#f6f6f8;padding:36px 24px 48px;">
   <div style="max-width:1280px;margin:0 auto 18px;text-align:center;">
     <h2 style="font-family:'Bebas Neue',sans-serif;font-size:2rem;letter-spacing:1.5px;color:#1a001f;margin:0 0 4px;">Todo lo que tenés que saber sobre el Mundial</h2>
-    <p style="font-family:'DM Sans',sans-serif;font-size:14px;color:#666;margin:0;">Seguinos en <a href="https://www.youtube.com/@femeninoinfoarg" target="_blank" style="color:#c800ff;font-weight:700;text-decoration:none;">YouTube</a> y mirá los videos de femeninoinfo</p>
+    <p style="font-family:'DM Sans',sans-serif;font-size:14px;color:#666;margin:0;">Seguinos en <a href="https://www.youtube.com/@femeninoinfoarg" target="_blank" style="color:#f9f64c;font-weight:700;text-decoration:none;">YouTube</a> y mirá los videos de femeninoinfo</p>
   </div>
   <div class="vid-wrap vid-par" style="margin-top:0">
     <div class="vid-box"><iframe src="https://www.youtube.com/embed/FT0dqP8567s" title="Mundial: todo lo que tenés que saber 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
@@ -1139,41 +1181,41 @@ document.addEventListener('DOMContentLoaded',function(){
 </section>
 </div>
 <style>
-  .header{background:#1a0035!important;border-bottom:2px solid rgba(200,0,255,0.3)!important;position:relative!important;overflow:hidden!important}
-  .header::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 0%,rgba(200,0,255,0.25) 40%,rgba(230,102,255,0.35) 50%,rgba(200,0,255,0.25) 60%,transparent 100%);background-size:200% 100%;animation:barreSweep 3s linear infinite;pointer-events:none;z-index:0}
+  .header{background:#1d0a55!important;border-bottom:2px solid rgba(249,246,76,0.3)!important;position:relative!important;overflow:hidden!important}
+  .header::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 0%,rgba(249,246,76,0.25) 40%,rgba(230,102,255,0.35) 50%,rgba(249,246,76,0.25) 60%,transparent 100%);background-size:200% 100%;animation:barreSweep 3s linear infinite;pointer-events:none;z-index:0}
   @keyframes barreSweep{0%{background-position:200% 0}100%{background-position:-200% 0}}
   .header-inner,.nav-mobile{position:relative;z-index:1}
-  .redes-section-nueva{background:#0a000f;padding:36px 24px;border-top:1px solid #1a003a}
+  .redes-section-nueva{background:#0c0430;padding:36px 24px;border-top:1px solid #1a003a}
   .redes-titulo{font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,0.35);text-align:center;margin-bottom:20px}
   .redes-row{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;max-width:500px;margin:0 auto}
   .red-item{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;padding:16px 24px;border-radius:10px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);transition:background 0.2s}
-  .red-item:hover{background:rgba(200,0,255,0.1);border-color:rgba(200,0,255,0.3)}
+  .red-item:hover{background:rgba(249,246,76,0.1);border-color:rgba(249,246,76,0.3)}
   .red-logo{width:28px;height:28px;object-fit:contain}
   .red-label{font-size:11px;color:rgba(255,255,255,0.45);letter-spacing:0.5px}
   .fixture-nuevo{padding:8px 4px}
   .fx-dia-bloque{margin-bottom:12px}
   .fx-dia-tag{display:flex;align-items:center;gap:8px;margin-bottom:6px;padding:0 4px}
-  .fx-dia-nombre{font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:2px;color:#c800ff;text-transform:uppercase}
-  .fx-dia-fecha{background:rgba(200,0,255,0.2);color:#e066ff;font-family:'Bebas Neue',sans-serif;font-size:10px;letter-spacing:1px;padding:2px 7px;border-radius:4px}
+  .fx-dia-nombre{font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:2px;color:#f9f64c;text-transform:uppercase}
+  .fx-dia-fecha{background:rgba(249,246,76,0.2);color:#fffb94;font-family:'Bebas Neue',sans-serif;font-size:10px;letter-spacing:1px;padding:2px 7px;border-radius:4px}
   .fx-partidos{display:flex;flex-direction:column;gap:4px}
   .fx-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.06);border-radius:6px;padding:7px 10px;display:flex;align-items:center;gap:8px;transition:background 0.15s}
-  .fx-card:hover{background:rgba(200,0,255,0.08)}
-  .fx-card-destacada{border-color:rgba(200,0,255,0.3);background:rgba(200,0,255,0.07)}
-  .fx-card-hora{font-family:'Bebas Neue',sans-serif;font-size:12px;color:#c800ff;min-width:36px;flex-shrink:0}
+  .fx-card:hover{background:rgba(249,246,76,0.08)}
+  .fx-card-destacada{border-color:rgba(249,246,76,0.3);background:rgba(249,246,76,0.07)}
+  .fx-card-hora{font-family:'Bebas Neue',sans-serif;font-size:12px;color:#f9f64c;min-width:36px;flex-shrink:0}
   .fx-card-equipos{display:flex;align-items:center;gap:6px;flex:1}
   .fx-escudo{width:18px;height:18px;object-fit:contain;flex-shrink:0}
   .fx-card-nombre{font-size:11px;color:rgba(255,255,255,0.85);font-weight:500;white-space:nowrap}
   .fx-card-vs{font-size:9px;color:rgba(255,255,255,0.3);font-weight:400;flex-shrink:0}
   .fx-card-estadio{font-size:9px;color:rgba(255,255,255,0.3);text-align:right;white-space:nowrap;flex-shrink:0}
-  .search-toggle{background:rgba(200,0,255,0.15);border:1.5px solid rgba(200,0,255,0.4);border-radius:8px;width:38px;height:38px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all 0.2s;color:#c800ff;font-size:17px;flex-shrink:0}
-  .search-toggle:hover,.search-toggle.active{background:rgba(200,0,255,0.3);border-color:#c800ff}
-  .search-bar{background:#0d0020;border-bottom:2px solid #3d0066;overflow:hidden;max-height:0;transition:max-height 0.3s ease,padding 0.3s ease;padding:0 24px;position:relative;z-index:99}
+  .search-toggle{background:rgba(249,246,76,0.15);border:1.5px solid rgba(249,246,76,0.4);border-radius:8px;width:38px;height:38px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all 0.2s;color:#f9f64c;font-size:17px;flex-shrink:0}
+  .search-toggle:hover,.search-toggle.active{background:rgba(249,246,76,0.3);border-color:#f9f64c}
+  .search-bar{background:#0d0020;border-bottom:2px solid #2f1280;overflow:hidden;max-height:0;transition:max-height 0.3s ease,padding 0.3s ease;padding:0 24px;position:relative;z-index:99}
   .search-bar.open{max-height:500px;padding:16px 24px}
   .search-bar-inner{max-width:1280px;margin:0 auto}
-  .search-input-wrap{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,0.06);border:1.5px solid rgba(200,0,255,0.35);border-radius:10px;padding:12px 18px}
-  .search-input-wrap:focus-within{border-color:#c800ff;background:rgba(200,0,255,0.07)}
-  .search-icon{color:rgba(200,0,255,0.7);font-size:18px;flex-shrink:0}
-  .search-input{background:none;border:none;outline:none;color:#fff;font-size:15px;font-family:'DM Sans',sans-serif;flex:1;caret-color:#c800ff}
+  .search-input-wrap{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,0.06);border:1.5px solid rgba(249,246,76,0.35);border-radius:10px;padding:12px 18px}
+  .search-input-wrap:focus-within{border-color:#f9f64c;background:rgba(249,246,76,0.07)}
+  .search-icon{color:rgba(249,246,76,0.7);font-size:18px;flex-shrink:0}
+  .search-input{background:none;border:none;outline:none;color:#fff;font-size:15px;font-family:'DM Sans',sans-serif;flex:1;caret-color:#f9f64c}
   .search-input::placeholder{color:rgba(255,255,255,0.3)}
   .search-clear{background:none;border:none;color:rgba(255,255,255,0.3);font-size:18px;cursor:pointer;padding:0;display:none}
   .search-clear.visible{display:block}
@@ -1181,35 +1223,35 @@ document.addEventListener('DOMContentLoaded',function(){
   .search-empty{font-size:13px;color:rgba(255,255,255,0.35);text-align:center;padding:20px 0}
   .search-results-list{display:flex;flex-direction:column;gap:6px;margin-top:10px;max-height:360px;overflow-y:auto}
   .search-result-item{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:8px;padding:10px 14px;cursor:pointer;transition:all 0.15s;text-decoration:none}
-  .search-result-item:hover{background:rgba(200,0,255,0.1);border-color:rgba(200,0,255,0.35);transform:translateX(2px)}
+  .search-result-item:hover{background:rgba(249,246,76,0.1);border-color:rgba(249,246,76,0.35);transform:translateX(2px)}
   .search-result-img{width:64px;height:42px;border-radius:5px;object-fit:cover;flex-shrink:0;background:#2a0044;display:block}
   .search-result-info{flex:1;min-width:0}
   .search-result-titulo{font-size:13px;font-weight:700;color:#fff;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:4px}
   .search-result-meta{display:flex;align-items:center;gap:8px}
   .search-badge{font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:2px 7px;border-radius:3px;color:#fff}
-  .badge-apertura{background:#3d0066}.badge-seleccion{background:#005cbf}.badge-internacional{background:#006644}.badge-mundial2027{background:#009c3b}
+  .badge-apertura{background:#2f1280}.badge-seleccion{background:#4b22a8}.badge-internacional{background:#6a3fd0}.badge-mundial2027{background:#8f6ae8}
   .search-result-fecha{font-size:10px;color:rgba(255,255,255,0.35)}
-  .search-arrow{color:rgba(200,0,255,0.5);font-size:16px;flex-shrink:0}
-  .search-mark{background:rgba(200,0,255,0.35);color:#fff;border-radius:2px;padding:0 2px}
+  .search-arrow{color:rgba(249,246,76,0.5);font-size:16px;flex-shrink:0}
+  .search-mark{background:rgba(249,246,76,0.35);color:#fff;border-radius:2px;padding:0 2px}
   .sec-clara{background:#f6f6f8;padding:48px 0;border-top:5px solid transparent}
   .sec-clara-inner{max-width:1280px;margin:0 auto;padding:0 24px}
-  .sec-arg{border-top-color:#3d0066}.sec-sel{border-top-color:#005cbf}.sec-int{border-top-color:#006644}
-  .sec-title-arg{color:#3d0066!important}.sec-title-sel{color:#005cbf!important}.sec-title-int{color:#006644!important}
-  .line-arg{background:#3d0066!important}.line-sel{background:#005cbf!important}.line-int{background:#006644!important}
+  .sec-arg{border-top-color:#2f1280}.sec-sel{border-top-color:#4b22a8}.sec-int{border-top-color:#6a3fd0}
+  .sec-title-arg{color:#2f1280!important}.sec-title-sel{color:#4b22a8!important}.sec-title-int{color:#6a3fd0!important}
+  .line-arg{background:#2f1280!important}.line-sel{background:#4b22a8!important}.line-int{background:#6a3fd0!important}
   .sec-clara .grid-card{box-shadow:0 2px 12px rgba(0,0,0,0.12)}
   .sec-clara .grid-card:hover{box-shadow:0 6px 20px rgba(0,0,0,0.18);transform:translateY(-3px)}
   .ver-mas-btn{display:inline-block;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;padding:8px 18px;border-radius:6px;border:1.5px solid currentColor;text-decoration:none;transition:all 0.2s;white-space:nowrap;margin-bottom:4px}
-  .ver-mas-arg{color:#3d0066}.ver-mas-arg:hover{background:#3d0066;color:#fff}
-  .ver-mas-sel{color:#005cbf}.ver-mas-sel:hover{background:#005cbf;color:#fff}
-  .ver-mas-int{color:#006644}.ver-mas-int:hover{background:#006644;color:#fff}
+  .ver-mas-arg{color:#2f1280}.ver-mas-arg:hover{background:#2f1280;color:#fff}
+  .ver-mas-sel{color:#4b22a8}.ver-mas-sel:hover{background:#4b22a8;color:#fff}
+  .ver-mas-int{color:#6a3fd0}.ver-mas-int:hover{background:#6a3fd0;color:#fff}
   .ver-mas-mundial{color:#002776}.ver-mas-mundial:hover{background:#002776;color:#fff}
-  .sec-lib{border-top-color:#c9a227;background:linear-gradient(180deg,#fbf6e6 0%,#f6f6f8 70%)}
-  .sec-title-lib{color:#0b1f3f!important}
-  .line-lib{background:#c9a227!important}
-  .pill-lib{background:#0b1f3f!important;color:#e8c552!important}
-  .ver-mas-lib{color:#0b1f3f}.ver-mas-lib:hover{background:#0b1f3f;color:#e8c552}
-  .sec-mundial{border-top-color:#009c3b}
-  .sec-title-mundial{color:#009c3b!important}
+  .sec-lib{border-top-color:#f9f64c;background:linear-gradient(180deg,#f1ecfd 0%,#f6f6f8 70%)}
+  .sec-title-lib{color:#1d0a55!important}
+  .line-lib{background:#f9f64c!important}
+  .pill-lib{background:#1d0a55!important;color:#f9f64c!important}
+  .ver-mas-lib{color:#1d0a55}.ver-mas-lib:hover{background:#1d0a55;color:#f9f64c}
+  .sec-mundial{border-top-color:#8f6ae8}
+  .sec-title-mundial{color:#8f6ae8!important}
   .line-mundial{background:#002776!important}
   .pill-mundial{background:#ffdf00!important;color:#5a3d00!important}
   .home-featured{position:relative;display:block;border-radius:12px;overflow:hidden;height:220px;cursor:pointer;text-decoration:none;margin-bottom:14px}
@@ -1275,12 +1317,12 @@ function renderTablaPanel() {
   if(target) target.style.display = 'block';
 }
 function makeGridCard(n, idx) {
-  var badgeColors = { apertura:'#3d0066', seleccion:'#005cbf', internacional:'#006644', mundial2027:'#ffdf00', libertadores:'#a8741a' };
+  var badgeColors = { apertura:'#2f1280', seleccion:'#4b22a8', internacional:'#6a3fd0', mundial2027:'#8f6ae8', libertadores:'#3a1a8a' };
   var badgeLabel = BADGE_LABELS[n.categoria] || n.categoria;
-  var badgeBg = badgeColors[n.categoria] || '#c800ff';
-  var badgeTextColor = n.categoria === 'mundial2027' ? '#5a3d00' : '#fff';
-  var borderColors = { apertura:'#3d0066', seleccion:'#005cbf', internacional:'#006644', mundial2027:'#009c3b', libertadores:'#a8741a' };
-  var borderColor = borderColors[n.categoria] || '#c800ff';
+  var badgeBg = badgeColors[n.categoria] || '#f9f64c';
+  var badgeTextColor = '#fff';
+  var borderColors = { apertura:'#2f1280', seleccion:'#4b22a8', internacional:'#6a3fd0', mundial2027:'#8f6ae8', libertadores:'#3a1a8a' };
+  var borderColor = borderColors[n.categoria] || '#f9f64c';
   var esDestacada = idx === 0;
   var div = document.createElement('div');
   div.className = 'grid-card' + (esDestacada ? ' featured' : '');
@@ -1299,10 +1341,10 @@ function makeGridCard(n, idx) {
   return div;
 }
 function makeCarruselCard(n) {
-  var badgeColors = { apertura:'#3d0066', seleccion:'#005cbf', internacional:'#006644', mundial2027:'#ffdf00', libertadores:'#a8741a' };
+  var badgeColors = { apertura:'#2f1280', seleccion:'#4b22a8', internacional:'#6a3fd0', mundial2027:'#8f6ae8', libertadores:'#3a1a8a' };
   var badgeLabel = BADGE_LABELS[n.categoria] || n.categoria;
-  var badgeBg = badgeColors[n.categoria] || '#c800ff';
-  var badgeTextColor = n.categoria === 'mundial2027' ? '#5a3d00' : '#fff';
+  var badgeBg = badgeColors[n.categoria] || '#f9f64c';
+  var badgeTextColor = '#fff';
   var div = document.createElement('div');
   div.className = 'carrusel-card';
   div.onclick = function(){ window.open(n.pagina,'_blank'); };
@@ -1374,13 +1416,13 @@ function cargarUltimaNoticia() {
   if(t3) {
     t3.innerHTML = '';
     var cats = {seleccion:'Selección', apertura:'Argentino', internacional:'Internacional', libertadores:'Libertadores', mundial2027:'Mundial 2027'};
-    var cols = { apertura:'#3d0066', seleccion:'#005cbf', internacional:'#006644', libertadores:'#a8741a', mundial2027:'#c800ff' };
+    var cols = { apertura:'#2f1280', seleccion:'#4b22a8', internacional:'#6a3fd0', libertadores:'#3a1a8a', mundial2027:'#8f6ae8' };
     heroSlides.forEach(function(m){
       var card = document.createElement('div');
       card.className = 'top3-card';
       card.onclick = function(){ window.open(m.pagina,'_blank'); };
       card.innerHTML = '<img src="'+m.imagen+'" alt=""/><div class="top3-ov"></div>'+
-        '<div class="top3-body"><span class="top3-cat" style="background:'+(cols[m.categoria]||'#c800ff')+'">'+(cats[m.categoria]||m.categoria)+'</span>'+
+        '<div class="top3-body"><span class="top3-cat" style="background:'+(cols[m.categoria]||'#f9f64c')+'">'+(cats[m.categoria]||m.categoria)+'</span>'+
         '<p class="top3-t">'+m.titulo+'</p><span class="top3-f">'+m.fecha+'</span></div>';
       t3.appendChild(card);
     });
@@ -1405,11 +1447,11 @@ function renderCarruselUltimas(lista) {
   lista.forEach(function(n) { el.appendChild(makeCarruselCard(n)); });
 }
 var HOME_CAT_BG = { apertura:'rgba(61,0,102,0.1)', seleccion:'rgba(0,92,191,0.1)', internacional:'rgba(0,102,68,0.1)', mundial2027:'rgba(0,156,59,0.1)' };
-var HOME_CAT_COLOR = { apertura:'#3d0066', seleccion:'#005cbf', internacional:'#006644', mundial2027:'#009c3b', libertadores:'#a8741a' };
+var HOME_CAT_COLOR = { apertura:'#2f1280', seleccion:'#4b22a8', internacional:'#6a3fd0', mundial2027:'#8f6ae8', libertadores:'#3a1a8a' };
 function makeHomeCatCard(n) {
   var label = BADGE_LABELS[n.categoria] || n.categoria;
-  var color = HOME_CAT_COLOR[n.categoria] || '#c800ff';
-  var textColor = n.categoria === 'mundial2027' ? '#5a3d00' : '#fff';
+  var color = HOME_CAT_COLOR[n.categoria] || '#f9f64c';
+  var textColor = '#fff';
   var a = document.createElement('a');
   a.className = 'home-cat-card';
   a.href = n.pagina;
@@ -1435,10 +1477,10 @@ function renderHomeFeatured(containerId, n) {
   if(!el) return;
   el.innerHTML = '';
   if(!n) return;
-  var badgeColors = { apertura:'#3d0066', seleccion:'#005cbf', internacional:'#006644', mundial2027:'#ffdf00', libertadores:'#a8741a' };
+  var badgeColors = { apertura:'#2f1280', seleccion:'#4b22a8', internacional:'#6a3fd0', mundial2027:'#8f6ae8', libertadores:'#3a1a8a' };
   var badgeLabel = BADGE_LABELS[n.categoria] || n.categoria;
-  var badgeBg = badgeColors[n.categoria] || '#c800ff';
-  var badgeTextColor = n.categoria === 'mundial2027' ? '#5a3d00' : '#fff';
+  var badgeBg = badgeColors[n.categoria] || '#f9f64c';
+  var badgeTextColor = '#fff';
   var a = document.createElement('a');
   a.className = 'home-featured';
   a.href = n.pagina;
@@ -1474,9 +1516,9 @@ function renderHomeEditorial(containerId, items) {
   var el = document.getElementById(containerId);
   if(!el) return;
   el.innerHTML = '';
-  var dotColors = { apertura:'#3d0066', seleccion:'#005cbf', internacional:'#006644', mundial2027:'#009c3b', libertadores:'#a8741a' };
+  var dotColors = { apertura:'#2f1280', seleccion:'#4b22a8', internacional:'#6a3fd0', mundial2027:'#8f6ae8', libertadores:'#3a1a8a' };
   items.forEach(function(n) {
-    var dotColor = dotColors[n.categoria] || '#c800ff';
+    var dotColor = dotColors[n.categoria] || '#f9f64c';
     var label = BADGE_LABELS[n.categoria] || n.categoria;
     var a = document.createElement('a');
     a.className = 'home-edit-row';

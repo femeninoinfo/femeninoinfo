@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Tabla de posiciones del fútbol femenino argentino — femeninoinfo</title>
+  <meta name="description" content="Tablas completas del fútbol femenino argentino: Clausura 2026, Apertura 2026 y Tabla Anual."/>
+  <link rel="icon" href="logo-fondo.png"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;600;700&family=Montserrat:wght@800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    body{background:#0c0430}
+    .tp-wrap{max-width:860px;margin:0 auto;padding:28px 16px 56px}
+    .tp-volver{display:inline-block;color:#fffb94;font-weight:700;font-size:13px;margin-bottom:14px}
+    .tp-titulo{font-family:'Barlow Condensed','Bebas Neue',sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;color:#fff;font-size:clamp(30px,6vw,48px);line-height:1;margin:0 0 6px}
+    .tp-sub{color:#c9b8f5;font-size:14px;margin:0 0 20px}
+    .tp-tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+    .tp-tab{background:#1d0a55;color:#c9b8f5;border:1px solid #4b22a8;border-radius:999px;padding:9px 20px;font-family:'DM Sans',sans-serif;font-weight:700;font-size:13px;cursor:pointer}
+    .tp-tab.active{background:#f9f64c;color:#1b0852;border-color:#f9f64c}
+    .tp-card{background:#160742;border:1px solid #3a1a8a;border-radius:14px;overflow:hidden}
+    .tp-table{width:100%;border-collapse:collapse;font-family:'DM Sans',sans-serif}
+    .tp-table th{background:#2f1280;color:#fffb94;font-size:11px;letter-spacing:1px;text-transform:uppercase;padding:11px 10px;text-align:center}
+    .tp-table th:nth-child(2){text-align:left}
+    .tp-table td{padding:11px 10px;text-align:center;color:#e6dcff;font-size:14px;border-bottom:1px solid rgba(201,184,245,.12)}
+    .tp-table td.eq{text-align:left;color:#fff;font-weight:600;display:flex;align-items:center;gap:10px}
+    .tp-table td.eq img{width:24px;height:24px;object-fit:contain;flex-shrink:0}
+    .tp-table td.pts{font-weight:800;color:#fff;font-size:15px}
+    .tp-table tr:nth-child(-n+3) td.pos{color:#f9f64c;font-weight:800}
+    .tp-table tr.campeon td{background:rgba(249,246,76,.12)}
+    .tp-table tr.campeon td.pts{color:#1b0852;}
+    .tp-table tr.campeon td.pts span{background:#f9f64c;color:#1b0852;padding:3px 9px;border-radius:6px}
+    .tp-table tr.desc td{color:#9b8cc9}
+    .tp-tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:2px 8px;border-radius:5px;margin-left:4px;white-space:nowrap}
+    .tp-tag.camp{background:#f9f64c;color:#1b0852}
+    .tp-tag.desc{background:#3a1a8a;color:#c9b8f5}
+    .tp-nota{color:#9b8cc9;font-size:12px;padding:12px 14px;line-height:1.5}
+    @media(max-width:560px){.tp-table td,.tp-table th{padding:9px 5px;font-size:12.5px}.tp-table td.eq img{width:20px;height:20px}.tp-table td.eq{gap:6px}}
+  </style>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7MFZ13PSXM"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-7MFZ13PSXM');</script>
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="brand"><img src="logo-nuevo.png" alt="femeninoinfo" class="brand-logo"/><span class="brand-name">femeninoinfo</span></a>
+    <nav class="nav">
+      <a href="futbol-argentino.html">Fútbol Argentino</a>
+      <a href="seleccion-argentina.html">Selección Argentina</a>
+      <a href="internacional.html">Internacional</a>
+      <a href="mundial-2027.html">Mundial 2027</a>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+  <nav class="nav-mobile" id="navMobile">
+    <a href="futbol-argentino.html" onclick="toggleMenu()">Fútbol Argentino</a>
+    <a href="seleccion-argentina.html" onclick="toggleMenu()">Selección Argentina</a>
+    <a href="internacional.html" onclick="toggleMenu()">Internacional</a>
+    <a href="mundial-2027.html" onclick="toggleMenu()">Mundial 2027</a>
+  </nav>
+</header>
+
+<main class="tp-wrap">
+  <a href="index.html" class="tp-volver">← Volver al inicio</a>
+  <h1 class="tp-titulo">Tabla de posiciones</h1>
+  <p class="tp-sub">Primera División del fútbol femenino argentino · Temporada 2026</p>
+  <div class="tp-tabs" id="tpTabs"></div>
+  <div class="tp-card">
+    <table class="tp-table">
+      <thead><tr><th>#</th><th>Equipo</th><th>PJ</th><th>Dif</th><th>Pts</th></tr></thead>
+      <tbody id="tpBody"></tbody>
+    </table>
+    <p class="tp-nota" id="tpNota"></p>
+  </div>
+</main>
+
+<section class="redes-section-nueva">
+  <p class="redes-titulo">Seguinos en redes</p>
+  <div class="redes-row">
+    <a href="https://www.instagram.com/femeninoinfo" target="_blank" class="red-item"><img src="https://cdn.simpleicons.org/instagram/ffffff" class="red-logo" alt="Instagram"/><span class="red-label">Instagram</span></a>
+    <a href="https://www.tiktok.com/@femeninoinfo" target="_blank" class="red-item"><img src="https://cdn.simpleicons.org/tiktok/ffffff" class="red-logo" alt="TikTok"/><span class="red-label">TikTok</span></a>
+    <a href="https://twitter.com/femeninoinfo" target="_blank" class="red-item"><img src="https://cdn.simpleicons.org/x/ffffff" class="red-logo" alt="X / Twitter"/><span class="red-label">X / Twitter</span></a>
+    <a href="https://www.youtube.com/@femeninoinfoarg" target="_blank" class="red-item"><img src="https://cdn.simpleicons.org/youtube/ffffff" class="red-logo" alt="YouTube"/><span class="red-label">YouTube</span></a>
+  </div>
+  <p class="redes-mail"><a href="mailto:femeninoinfo.marketing@gmail.com">femeninoinfo.marketing@gmail.com</a></p>
+</section>
+
+<script src="tablas-data.js"></script>
+<script>
+(function(){
+  var tabs=document.getElementById('tpTabs'),body=document.getElementById('tpBody'),nota=document.getElementById('tpNota');
+  var orden=['clausura','apertura','anual'];
+  function render(k){
+    var t=TABLAS[k];
+    Array.prototype.forEach.call(tabs.children,function(b){b.classList.toggle('active',b.getAttribute('data-k')===k)});
+    body.innerHTML=t.filas.map(function(f,i){
+      var esCamp=f[0]===t.campeon&&i===0, esDesc=(t.descienden||[]).indexOf(f[0])>-1;
+      var tag=esCamp?'<span class="tp-tag camp">'+(k==='anual'?'Líder':'Campeonas')+'</span>':(esDesc?'<span class="tp-tag desc">Descenso</span>':'');
+      return '<tr class="'+(esCamp?'campeon':'')+(esDesc?' desc':'')+'"><td class="pos">'+(i+1)+'</td><td class="eq"><img src="'+ESCUDOS[f[0]]+'" alt=""/>'+f[0]+tag+'</td><td>'+f[1]+'</td><td>'+(f[2]>0?'+':'')+f[2]+'</td><td class="pts">'+(esCamp?'<span>'+f[3]+'</span>':f[3])+'</td></tr>';
+    }).join('');
+    nota.textContent=t.nota;
+    if(history.replaceState)history.replaceState(null,'','#'+k);
+  }
+  orden.forEach(function(k){
+    var b=document.createElement('button');b.className='tp-tab';b.setAttribute('data-k',k);b.textContent=TABLAS[k].titulo;
+    b.onclick=function(){render(k)};tabs.appendChild(b);
+  });
+  var h=location.hash.replace('#','');render(TABLAS[h]?h:'clausura');
+})();
+</script>
+<script src="main.js"></script>
+</body>
+</html>

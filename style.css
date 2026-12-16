@@ -4,16 +4,16 @@
    ============================ */
 
 :root {
-  --purple: #3d0066;
-  --purple-mid: #5c0099;
-  --purple-light: #8b00cc;
-  --accent: #c800ff;
-  --accent-soft: #e066ff;
+  --purple: #2f1280;
+  --purple-mid: #4b22a8;
+  --purple-light: #6a3fd0;
+  --accent: #f9f64c;
+  --accent-soft: #fffb94;
   --white: #ffffff;
-  --off-white: #f6f6f8;
-  --dark: #0a000f;
-  --dark-2: #130020;
-  --dark-3: #1e0033;
+  --off-white: #f6f4fc;
+  --dark: #0c0430;
+  --dark-2: #12053a;
+  --dark-3: #1b0b52;
   --gray: #888;
   --gray-light: #ccc;
   --text: #1a001f;
@@ -478,3 +478,45 @@ body .header { background: #1a0035 !important; border-bottom: 2px solid #6a1fc2 
   .nota-grilla { height: auto !important; grid-template-rows: auto !important; }
   .hero-tabla-inner.portal-3col .hero-right { height: auto !important; }
 }
+
+/* ============================================================
+   IDENTIDAD 2026 — violeta + amarillo (logo nuevo)
+   Amarillo #f9f64c · Violeta profundo #1d0a55 · Violeta medio #4b22a8
+   ============================================================ */
+body .header { background: #1d0a55 !important; border-bottom: 2px solid #f9f64c !important; }
+.brand-logo { width: 44px; height: 44px; border-radius: 10px; object-fit: cover; filter: none; }
+.brand-name { color: #fff; }
+.brand-name b { color: #f9f64c; }
+.nav a { color: #e6dcff; }
+.nav a:hover { background: rgba(249,246,76,.16); color: #f9f64c; }
+.nav a[style*="e8c552"] { background: #f9f64c; color: #1b0852 !important; }
+.nav a.nav-trabaja { border-color: #f9f64c !important; color: #f9f64c; }
+.nav a.nav-trabaja:hover { background: #f9f64c; color: #1b0852; }
+.nav-mobile { background: #12053a; border-top: 1px solid #4b22a8; }
+.nav-mobile a[style*="e8c552"], .nav-mobile a.nav-trabaja { color: #f9f64c !important; }
+.search-toggle { background: rgba(249,246,76,.12) !important; border-color: rgba(249,246,76,.5) !important; color: #f9f64c !important; }
+.search-input { caret-color: #f9f64c !important; }
+/* botones amarillos: texto oscuro para que se lea */
+.carrusel-btn, .pill-ultimas, .hero-left .hero-btn { color: #1b0852; }
+.carrusel-btn { box-shadow: 0 2px 12px rgba(249,246,76,.35); }
+/* categorias: todo en violeta, sin azul ni verde */
+.pill-seleccion { background: #4b22a8; }
+.pill-internacional { background: #6a3fd0; }
+.cat-sel, .cat-int { background: rgba(75,34,168,.12); color: #4b22a8; }
+.section-dark .cat-sel, .section-dark .cat-int { background: rgba(249,246,76,.14); color: #fffb94; }
+/* notas */
+.art-bajada { border-left-color: #f9f64c !important; }
+.art-separador { background: #f9f64c !important; }
+.seguir-leyendo { border-top-color: #f9f64c !important; }
+.seguir-card { border-top-color: #f9f64c !important; }
+.art-marcador { background: #2f1280 !important; border-bottom-color: #f9f64c !important; }
+.art-body a { color: #4b22a8; }
+/* bloques inferiores */
+.redes-section-nueva { background: #07031c; border-top: 1px solid #2f1280; }
+.red-item:hover { background: rgba(249,246,76,.1); border-color: rgba(249,246,76,.3); }
+.fin-bloques, .fin-links { background: #1d0a55; border-top-color: #f9f64c !important; }
+.fin-btn { background: #f9f64c; color: #1b0852; }
+.fin-btn:hover { background: #fffb94; }
+.videos-nota { background: #12053a; border-top-color: #2f1280; }
+.vn-chip { background: #2f1280; border-color: #4b22a8; }
+.vn-chip:hover { background: rgba(249,246,76,.15); }
