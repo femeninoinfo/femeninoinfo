@@ -1,5 +1,41 @@
 const noticias = [
   {
+    id: 301,
+    titulo: "Indiana Fernández se sumaría al cuerpo técnico de Portanova en la Selección rumbo al Mundial 2027",
+    resumen: "Según Infobae, la entrenadora que dirigió siete años a Banfield será ayudante de campo del equipo mayor en 2027.",
+    imagen: "https://www.infobae.com/resizer/v2/TKY4TIPMHJGPFBAPMZACSDFDMY.jpg?auth=13cc17dbdd8590c5f562669fafaa95cc83689abb690287c7cd10d2d17f7c64bc&smart=true&width=1200&height=630&quality=85",
+    categoria: "seleccion",
+    fecha: "22 dic 2026",
+    pagina: "indiana-fernandez-cuerpo-tecnico-seleccion-argentina-portanova-mundial-2027.html"
+  },
+  {
+    id: 300,
+    titulo: "Racing será el único representante argentino en la Libertadores Femenina 2027",
+    resumen: "La Academia ganó el Trofeo de Campeonas ante Boca y jugará por primera vez el torneo continental.",
+    imagen: "https://periodismodeizquierda.com/wp-content/uploads/2026/12/racing-campeon.jpg",
+    categoria: "apertura",
+    fecha: "22 dic 2026",
+    pagina: "racing-unico-representante-argentino-libertadores-femenina-2027.html"
+  },
+  {
+    id: 299,
+    titulo: "Racing, campeón del Trofeo de Campeonas: el año perfecto de la Academia",
+    resumen: "Con el triunfo ante Boca, el equipo de Bracamonte sumó su segundo título de 2026, después del Apertura.",
+    imagen: "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762307_1000x563_16%2D9.jpg",
+    categoria: "apertura",
+    fecha: "22 dic 2026",
+    pagina: "racing-campeon-trofeo-de-campeonas-femenino-segundo-titulo-2026.html"
+  },
+  {
+    id: 298,
+    titulo: "Así fue la final: Racing y Boca igualaron 0-0 y la Academia ganó 7-6 por penales",
+    resumen: "Racing tuvo las mejores ocasiones, Boca respondió y la definición llegó a diez penales por lado. Bobadilla fue figura y Reche marcó el último.",
+    imagen: "https://static.misionesonline.news/wp-content/uploads/2026/12/trofeo-de-campeonas-racing-vencio-7-6-a-boca-en-los-penales-.jpg",
+    categoria: "apertura",
+    fecha: "22 dic 2026",
+    pagina: "racing-boca-trofeo-de-campeonas-femenino-0-0-penales-cronica-final.html"
+  },
+  {
     id: 297,
     titulo: "Ya están a la venta las entradas para Boca-Racing por el Trofeo de Campeonas",
     resumen: "Generales a $10.000 y plateas a $20.000, solo por Deportick. El partido es el sábado 19 de diciembre en Quilmes.",
