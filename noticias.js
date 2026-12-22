@@ -12,7 +12,7 @@ const noticias = [
     id: 300,
     titulo: "Racing será el único representante argentino en la Libertadores Femenina 2027",
     resumen: "La Academia ganó el Trofeo de Campeonas ante Boca y jugará por primera vez el torneo continental.",
-    imagen: "https://periodismodeizquierda.com/wp-content/uploads/2026/12/racing-campeon.jpg",
+    imagen: "https://i.headtopics.com/images/2026/12/20/pagina12/racing-venci-a-boca-por-penales-y-se-clasific-a-la-racing-venci-a-boca-por-penales-y-se-clasific-a-la-DE6C5E994C80C59578CA38D01528D797.webp",
     categoria: "apertura",
     fecha: "22 dic 2026",
     pagina: "racing-unico-representante-argentino-libertadores-femenina-2027.html"
