@@ -1,5 +1,23 @@
 const noticias = [
   {
+    id: 303,
+    titulo: "74.095 personas: la final América-Rayadas rompió el récord de asistencia de la Liga MX Femenil",
+    resumen: "Superó por 15.939 personas la marca de 2023 y entró entre los diez partidos de fútbol femenino más concurridos del mundo.",
+    imagen: "https://assets.ejecentral.com.mx/dims4/default/4f013b7/2147483647/strip/true/crop/1280x720+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk3-prod-ejecentral.s3.us-west-2.amazonaws.com%2Fbrightspot%2F73%2Fbe%2F6b8a3d614e8c8729fabe643866e3%2Frecord-america-vs-rayadas-estadio-banorte.jpeg",
+    categoria: "internacional",
+    fecha: "28 dic 2026",
+    pagina: "america-rayadas-final-liga-mx-femenil-74095-record-asistencia.html"
+  },
+  {
+    id: 302,
+    titulo: "América es bicampeón de la Liga MX Femenil: 3-3 con Rayadas y una final de 12 goles",
+    resumen: "Las Águilas ganaron 7-5 en el global y lograron su primer bicampeonato de liga, con un gol de Priscila da Silva sobre el final.",
+    imagen: "https://24-horas.mx/wp-content/uploads/mexico/2026/12/AMERICA-BICAMPEON-FEMENIL-afp-2.jpg",
+    categoria: "internacional",
+    fecha: "28 dic 2026",
+    pagina: "america-bicampeon-liga-mx-femenil-rayadas-3-3-final-12-goles.html"
+  },
+  {
     id: 301,
     titulo: "Indiana Fernández se sumaría al cuerpo técnico de Portanova en la Selección rumbo al Mundial 2027",
     resumen: "Según Infobae, la entrenadora que dirigió siete años a Banfield será ayudante de campo del equipo mayor en 2027.",
