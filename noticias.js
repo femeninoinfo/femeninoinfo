@@ -1,5 +1,14 @@
 const noticias = [
   {
+    id: 305,
+    titulo: "Tres Mundiales y un triunfo ante Alemania, el 2026 de las Selecciones argentinas",
+    resumen: "La Mayor sacó el pasaje a Brasil 2027 y le ganó por primera vez a Alemania. La Sub 17 debutó en un Mundial y la Sub 20 volvió a llegar a octavos.",
+    imagen: "seleccion-gano-2-1-alemania-remate.jpg",
+    categoria: "seleccion",
+    fecha: "30 dic 2026",
+    pagina: "balance-2026-selecciones-argentinas-femeninas-tres-mundiales-triunfo-alemania.html"
+  },
+  {
     id: 304,
     titulo: "The Guardian incluyó a Annika Paz entre las 10 jóvenes a seguir en el Mundial 2027",
     resumen: "La delantera argentina de 18 años integra la lista del medio británico rumbo a Brasil, que también incluye a dos posibles rivales de la Selección en el Grupo C.",
