@@ -1,5 +1,14 @@
 const noticias = [
   {
+    id: 304,
+    titulo: "The Guardian incluyó a Annika Paz entre las 10 jóvenes a seguir en el Mundial 2027",
+    resumen: "La delantera argentina de 18 años integra la lista del medio británico rumbo a Brasil, que también incluye a dos posibles rivales de la Selección en el Grupo C.",
+    imagen: "https://www.infobae.com/resizer/v2/UJVORBLY3BG3TO5Y477V7BOQMY.jpg?auth=d86692e5262f25058e4d1f63afc285bbc30cc934854801f3454df95cd7a11e3d&smart=true&width=800&height=533&quality=85",
+    categoria: "seleccion",
+    fecha: "30 dic 2026",
+    pagina: "annika-paz-the-guardian-10-jovenes-a-seguir-mundial-femenino-2027.html"
+  },
+  {
     id: 303,
     titulo: "74.095 personas: la final América-Rayadas rompió el récord de asistencia de la Liga MX Femenil",
     resumen: "Superó por 15.939 personas la marca de 2023 y entró entre los diez partidos de fútbol femenino más concurridos del mundo.",
